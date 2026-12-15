@@ -4,210 +4,131 @@ allow-lan: false
 mode: rule
 log-level: info
 proxies:
-- type: vmess
-  name: 66ms | 🇺🇸_US_美国_IPV4 (7)
-  server: 104.18.42.163
-  port: 443
-  uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
-  cipher: auto
-  alterId: 0
-  tls: true
-  servername: guanwang.awsno.com
-  sni: guanwang.awsno.com
+- alpn:
+  - http/1.1
   client-fingerprint: chrome
+  name: 21ms | 🇫🇷FR_252|617KB/s|M003-260806
   network: ws
-  ws-opts:
-    path: /hls/cctv5phd.m3u8
-    headers:
-      Host: guanwang.awsno.com
-- type: vmess
-  name: 67ms | 🇺🇸 机场推荐:dafei.de 美国 89_IPV4
-  server: 188.114.99.137
-  port: 443
-  uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
-  cipher: auto
-  alterId: 0
-  tls: true
-  servername: guanwang.awsno.com
-  sni: guanwang.awsno.com
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /hls/cctv5phd.m3u8
-    headers:
-      Host: guanwang.awsno.com
-- name: ~5ms | 美国 744
-  type: vmess
-  network: ws
-  server: 104.19.21.63
-  port: 2086
-  uuid: e9e3cc13-db48-4cc1-8c24-7626439a5339
-  skip-cert-verify: true
-  alterId: 0
-  cipher: auto
-  ws-opts:
-    headers:
-      Host: ip11.freegradely.xyz
-    path: github.com/Alvin9999
-- name: ~5ms | 美国 144
-  type: trojan
-  network: ws
-  server: 172.67.74.2
-  port: 443
-  password: humanity
-  sni: www.ignitelimit.com
-  ws-opts:
-    headers:
-      Host: www.ignitelimit.com
-    path: /assignment
-- name: ~5ms | 美国 052
-  type: vmess
-  network: ws
-  server: 104.19.45.90
-  port: 2082
-  uuid: 5f3f09ad-89cb-4e94-a7ad-aa8239913555
-  skip-cert-verify: true
-  tls: false
-  alterId: 0
-  cipher: auto
-  ws-opts:
-    headers:
-      Host: ip27.6929198.xyz
-    path: github.com/Alvin9999
-- name: '~5ms | 美国 153 #2'
-  type: vmess
-  network: ws
-  server: 172.67.220.83
-  port: 443
-  uuid: 39cec18f-a439-427c-9a4e-aeb6fcdf6f53
-  skip-cert-verify: true
-  tls: true
-  alterId: 0
-  cipher: auto
-  ws-opts:
-    headers:
-      Host: linja05.hwcar.sbs
-    path: /linkws
-- name: ~5ms | 美国 1042
-  type: vmess
-  network: ws
-  server: 104.16.216.241
-  port: 443
-  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
-  skip-cert-verify: true
-  tls: true
-  alterId: 0
-  cipher: auto
-  ws-opts:
-    headers:
-      Host: nelly.homes
-    path: /linkvws
-- name: ~5ms | 🇺🇸 US 794 → tg@nicevpn123
-  server: 104.16.67.38
-  port: 2087
-  type: vmess
-  uuid: f584de15-2034-4170-a723-f48c2bae5e0f
-  alterId: 0
-  cipher: auto
-  tls: true
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /afrhms16v.bestxray.buzz/linkws
-  udp: true
-- name: ~5ms | 🏁RELAY-104.31.16.58-8021
-  server: 104.31.16.58
-  port: 443
-  type: vmess
-  uuid: F591CE71-33F8-4B12-824A-0167FA839ED9
-  alterId: 0
-  cipher: auto
-  tls: true
+  password: uFepQ5r4JSusbY
+  port: 2083
+  server: 162.159.140.245
   skip-cert-verify: false
-  network: ws
+  sni: floral-grass-aa1e.dianawpewpek1.workers.dev
+  type: trojan
+  udp: true
   ws-opts:
-    path: /speedtest
-- name: ~5ms | 美国 1025
-  type: vmess
+    headers:
+      User-Agent: Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like
+        Gecko) Chrome/49.0.2623.110 Safari/537.36
+    path: /
+    early-data-header-name: Sec-WebSocket-Protocol
+    max-early-data: 2048
+- alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  name: 21ms | 🇫🇷FR_251|929KB/s|M003-260806
   network: ws
-  server: 104.16.60.8
+  password: uFepQ5r4JSusbY
   port: 8443
-  uuid: 441da342-ce90-441e-bff9-d2ceb55e68ca
-  skip-cert-verify: true
-  tls: true
-  alterId: 0
-  cipher: auto
-  ws-opts:
-    headers:
-      Host: vpnsupportfast.vpnsuortfast.workers.dev
-    path: /ivideos.sbs/linkws
-- name: ~5ms | 🏁RELAY-154.92.9.174-7863
-  server: 154.92.9.174
-  port: 80
-  type: vmess
-  uuid: dd41b5cb-b72e-4a8c-c75a-3ecc928d6eb3
-  alterId: 0
-  cipher: auto
-  tls: false
+  server: 104.18.33.97
   skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /blue
-- name: ~5ms | 未知_🏳️_youtube@资源分享师_ZZ_113
-  password: humanity
-  port: 443
-  server: 104.21.8.107
-  skip-cert-verify: true
-  sni: www.ignitelimit.com
+  sni: floral-grass-aa1e.dianawpewpek1.workers.dev
   type: trojan
   udp: true
   ws-opts:
     headers:
-      Host: www.ignitelimit.com
-    path: /assignment
-- name: ~5ms | 🇺🇸 US 1002 → tg@nicevpn123
-  server: 104.21.41.21
-  port: 443
-  type: trojan
-  password: 64559da0-f51c-11ee-8db0-1239d0255272
-  sni: fr1.test3.net
-  skip-cert-verify: true
+      User-Agent: Mozilla/5.0 (Windows; U; Windows NT 6.1; en-US) AppleWebKit/534.10
+        (KHTML, like Gecko) Chrome/8.0.552.237 Safari/534.10
+    path: /
+    early-data-header-name: Sec-WebSocket-Protocol
+    max-early-data: 2048
+- client-fingerprint: chrome
+  name: 22ms | 🇫🇷FR_254|901KB/s|M003-260806
   network: ws
-  ws-opts:
-    path: '%25252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252Fhowdy'
-    headers:
-      Host: fr1.test3.net
-  udp: true
-- name: ~5ms | 🏁RELAY-172.67.122.83-7735
-  server: 172.67.122.83
-  port: 2095
-  type: vmess
-  uuid: 417d27fb-cb93-3bd8-9bf7-71cd91319821
-  alterId: 0
-  cipher: auto
-  tls: false
+  password: xhl549341
+  port: 443
+  server: cf.090227.xyz
   skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /hgcefomn
-- name: ~5ms | 俄罗斯 016
-  type: vmess
-  network: ws
-  server: 194.76.18.197
-  port: 443
-  uuid: 05641cf5-58d2-4ba4-a9f1-b3cda0b1fb1d
-  skip-cert-verify: true
-  tls: true
-  alterId: 0
-  cipher: auto
+  sni: tro.baiyi.cloudns.org
+  type: trojan
+  udp: true
   ws-opts:
     headers:
-      Host: e130917c-1b58-4136-b2d9-76dc920e0add.add97ee8-0f14-48a3-b2cd-979c56742e64.loseyourip.com
+      User-Agent: Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like
+        Gecko) Chrome/51.0.2704.103 Safari/537.36
+    path: /
+- alpn:
+  - http/1.1
+  client-fingerprint: unsafe
+  name: 22ms | 🇫🇷FR_250|896KB/s|M003-260806
+  network: ws
+  password: e7TTceggMwUMg+aFN:F4
+  port: 443
+  server: 188.114.98.0
+  skip-cert-verify: false
+  sni: apkd964o1oghltghht0l0of.pages.dev
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      User-Agent: Mozilla/5.0 (Windows NT 6.3; WOW64) AppleWebKit/537.36 (KHTML, like
+        Gecko) Chrome/51.0.2704.63 Safari/537.36
+    path: /tr/K6yFgCX8e93ySqOO4K
+    early-data-header-name: Sec-WebSocket-Protocol
+    max-early-data: 2560
+- client-fingerprint: chrome
+  name: 23ms | 🇫🇷FR_115|732KB/s|B007-260618
+  network: ws
+  password: GanNiNiangJiBai-Gun
+  port: 443
+  server: 190.93.246.83
+  skip-cert-verify: false
+  sni: ganniniang-hahaha.pages.dev
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      User-Agent: Mozilla/5.0 (Windows NT 6.3; Win64; x64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/69.0.3497.100 Safari/537.36
     path: /
 - alpn:
   - h3
   client-fingerprint: chrome
-  name: ~5ms | 🇫🇷FR_184|319KB/s|M003-260806
+  name: 23ms | 🇫🇷FR_122|527KB/s|M003-260806
+  network: ws
+  password: bpb-trojan
+  port: 443
+  server: 172.67.71.122
+  skip-cert-verify: false
+  sni: kargar001.pages.dev
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      User-Agent: Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/62.0.3202.94 Safari/537.36
+    path: /tr
+    early-data-header-name: Sec-WebSocket-Protocol
+    max-early-data: 2560
+- client-fingerprint: chrome
+  name: 23ms | 🇫🇷FR_253|463KB/s|M003-260806
+  network: ws
+  password: uFepQ5r4JSusbY
+  port: 8443
+  server: www.speedtest.net
+  skip-cert-verify: false
+  sni: floral-grass-aa1e.dianawpewpek1.workers.dev
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      User-Agent: Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/55.0.2883.87 Safari/537.36
+    path: /
+- alpn:
+  - h3
+  client-fingerprint: chrome
+  name: 24ms | 🇫🇷FR_123|675KB/s|M003-260806
   network: ws
   password: xhl549341
   port: 443
@@ -223,381 +144,9 @@ proxies:
     path: /
     early-data-header-name: Sec-WebSocket-Protocol
     max-early-data: 2560
-- name: ~5ms | 美国 747
-  type: vmess
-  network: ws
-  server: 104.26.8.156
-  port: 2086
-  uuid: e9e3cc13-db48-4cc1-8c24-7626439a5339
-  skip-cert-verify: true
-  alterId: 0
-  cipher: auto
-  ws-opts:
-    headers:
-      Host: ip1.1789034.xyz
-    path: github.com/Alvin9999
-- name: ~5ms | 🇺🇸 US 1997 → tg@nicevpn123
-  server: 104.19.44.97
-  port: 80
-  type: vmess
-  uuid: 1cfaad16-d2ba-4c49-af07-d7b9f11f43d0
-  alterId: 0
-  cipher: auto
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /xn--mes53ddysu0o3gl
-  udp: true
-- name: ~5ms | 🇺🇸 US 1996 → tg@nicevpn123
-  server: 104.19.44.76
-  port: 80
-  type: vmess
-  uuid: 1cfaad16-d2ba-4c49-af07-d7b9f11f43d0
-  alterId: 0
-  cipher: auto
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /xn--mes53ddysu0o3gl
-  udp: true
-- client-fingerprint: chrome
-  name: ~5ms | 🇵🇱PL²_5|6.3MB/s|GPT⁺|X|[广播|住宅拨号]
-  network: ws
-  password: humanity
-  port: 443
-  server: 104.18.7.147
-  skip-cert-verify: false
-  sni: www.creationlong.org
-  tls: true
-  type: trojan
-  udp: true
-  ws-opts:
-    headers:
-      User-Agent: Mozilla/5.0 (Windows NT 6.3; WOW64) AppleWebKit/537.36 (KHTML, like
-        Gecko) Chrome/48.0.2564.109 Safari/537.36
-    path: /assignment
-- client-fingerprint: chrome
-  name: ~5ms | 🇫🇷法国FR006 1.13MB/s中性 TG@jcnode
-  network: ws
-  password: humanity
-  port: 443
-  server: 216.24.57.1
-  servername: www.ignitelimit.com
-  skip-cert-verify: false
-  sni: www.ignitelimit.com
-  type: trojan
-  udp: true
-  ws-opts:
-    headers:
-      User-Agent: Mozilla/5.0 (Windows NT 6.3; Win64; x64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/62.0.3202.94 Safari/537.36
-    path: /assignment
-- name: ~5ms | 🏁RELAY-104.21.81.238-8111
-  server: 104.21.81.238
-  port: 80
-  type: vmess
-  uuid: 53d6758a-398c-435b-a4d3-a6d341f69c48
-  alterId: 0
-  cipher: auto
-  tls: false
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /
-- name: ~5ms | 🏁RELAY-154.92.9.253-7850
-  server: 154.92.9.253
-  port: 80
-  type: vmess
-  uuid: dd41b5cb-b72e-4a8c-c75a-3ecc928d6eb3
-  alterId: 0
-  cipher: auto
-  tls: false
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /blue
-- name: ~5ms | 巴西 012
-  type: vmess
-  network: ws
-  server: 188.114.99.0
-  port: 443
-  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
-  skip-cert-verify: true
-  tls: true
-  alterId: 1
-  cipher: auto
-  ws-opts:
-    headers:
-      Host: ophelia.mom
-    path: linkvws
-- name: ~5ms | 🏁RELAY-104.19.173.68-1578
-  server: www.digitalocean.com
-  port: 443
-  type: vmess
-  uuid: 3a3e263d-223f-49cc-bbdb-f7e07a55e6fe
-  alterId: 0
-  cipher: auto
-  tls: true
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /111111.online
-    headers:
-      Host: by.6111.online
-- name: ~5ms | 🏁RELAY-154.92.9.156-7866
-  server: 154.92.9.156
-  port: 80
-  type: vmess
-  uuid: dd41b5cb-b72e-4a8c-c75a-3ecc928d6eb3
-  alterId: 0
-  cipher: auto
-  tls: false
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /blue
-- name: ~5ms | 未知_🏳️_youtube@资源分享师_ZZ_209
-  password: humanity
-  port: 443
-  server: 104.18.152.179
-  skip-cert-verify: true
-  sni: www.ignitelimit.com
-  type: trojan
-  udp: true
-  ws-opts:
-    headers:
-      Host: www.ignitelimit.com
-    path: /assignment
-- name: ~5ms | 🇺🇸 US 1374 → tg@nicevpn123
-  server: 172.67.229.34
-  port: 2086
-  type: vmess
-  uuid: 58fe1542-5290-40ad-815a-77707a81afe5
-  alterId: 0
-  cipher: auto
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /IOebhLMhl1CTbFHbL95myfRX2
-  udp: true
-- name: ~5ms | 未知_🏳️_youtube@资源分享师_ZZ_120
-  password: humanity
-  port: 443
-  server: 104.18.152.73
-  skip-cert-verify: true
-  sni: www.ignitelimit.com
-  type: trojan
-  udp: true
-  ws-opts:
-    headers:
-      Host: www.ignitelimit.com
-    path: /assignment
-- name: ~5ms | 美国 055
-  type: vmess
-  network: ws
-  server: 104.19.45.42
-  port: 2095
-  uuid: 18d96190-c10f-448f-a82a-2d36df5c3cde
-  skip-cert-verify: true
-  tls: false
-  alterId: 0
-  cipher: auto
-  ws-opts:
-    headers:
-      Host: ip21.6016725.xyz
-    path: /github.com/Alvin9999
-- name: ~5ms | 美国 115
-  type: trojan
-  network: ws
-  server: 172.64.148.248
-  port: 8443
-  password: eeb6823c-b926-4ea2-866a-5542edd26e59
-  skip-cert-verify: false
-  sni: tjsp.hhxaf.cc.cd
-  client-fingerprint: chrome
-  ws-opts:
-    headers:
-      Host: tjsp.hhxaf.cc.cd
-    path: /
-- name: ~5ms | 🏁RELAY-104.31.16.35-8043
-  server: 104.31.16.35
-  port: 443
-  type: vmess
-  uuid: b3a21def-5fcc-47a8-a6a0-a34e29d5288a
-  alterId: 0
-  cipher: auto
-  tls: true
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /wss51068
-- name: ~5ms | 🏁RELAY-104.21.16.156-1365
-  server: uk.xlkjjs.top
-  port: 443
-  type: vmess
-  uuid: 6ea22ab5-2923-3feb-827c-79e4b8cd3f38
-  alterId: 0
-  cipher: auto
-  tls: true
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: uk.xlkjjs.top
-- name: ~5ms | 🇺🇸 US 2001 → tg@nicevpn123
-  server: 104.19.44.33
-  port: 80
-  type: vmess
-  uuid: 1cfaad16-d2ba-4c49-af07-d7b9f11f43d0
-  alterId: 0
-  cipher: auto
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /xn--mes53ddysu0o3gl
-  udp: true
-- name: ~5ms | 🇺🇸 US 1987 → tg@nicevpn123
-  server: 104.19.44.150
-  port: 80
-  type: vmess
-  uuid: 1cfaad16-d2ba-4c49-af07-d7b9f11f43d0
-  alterId: 0
-  cipher: auto
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /xn--mes53ddysu0o3gl
-  udp: true
-- name: ~5ms | 美国 468
-  type: vmess
-  network: grpc
-  server: speed.cloudflare.com
-  port: 2087
-  uuid: 2a3263e2-891c-4446-b474-a8c63acb6e25
-  skip-cert-verify: true
-  tls: true
-  alterId: 0
-  cipher: auto
-- name: ~5ms | 荷兰 024
-  type: vmess
-  network: ws
-  server: 160.153.1.100
-  port: 443
-  uuid: 950db6aa-4926-4616-816e-ec0312dcb87b
-  skip-cert-verify: true
-  tls: true
-  alterId: 0
-  cipher: auto
-  ws-opts:
-    headers:
-      Host: jahfkjha.cfd
-    path: /
-- name: '~5ms | 美国 387 #2'
-  type: vmess
-  network: ws
-  server: 172.67.136.244
-  port: 2087
-  uuid: 520a5f45-d354-42f4-a658-18dbc3754645
-  skip-cert-verify: true
-  tls: true
-  alterId: 0
-  cipher: auto
-  ws-opts:
-    headers:
-      Host: backend.app-browser.org
-    path: /fws
-- name: ~6ms | 🇺🇸 US 784 → tg@nicevpn123
-  server: 104.16.77.52
-  port: 443
-  type: ss
-  cipher: aes-128-gcm
-  password: 5M7xnl^v9SLL
-  plugin: v2ray-plugin
-  plugin-opts:
-    mode: websocket
-    host: v6.fjdd.shop
-    path: ''
-    tls: false
-    mux: false
-    skip-cert-verify: true
-  udp: true
-- name: ~6ms | 🏁RELAY-23.227.38.39-0107
-  server: 23.227.38.39
-  port: 443
-  type: vmess
-  uuid: 56a2188b-2ab7-402c-b9b8-34847fdf0958
-  alterId: 0
-  cipher: auto
-  tls: true
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /5QNROSRV
-    headers:
-      Host: oplg1.zhujicn2.com
-- name: ~6ms | 美国 701
-  type: vmess
-  network: ws
-  server: 162.159.137.178
-  port: 80
-  uuid: 88a25bf3-18af-486f-b194-d87e976c230b
-  skip-cert-verify: true
-  alterId: 0
-  cipher: auto
-  ws-opts:
-    headers:
-      Host: 165067316419432025062817003642514.s15.chibaba.filegear-sg.me
-    path: /s15.html
-- name: ~6ms | 美国 697
-  type: vmess
-  network: ws
-  server: ip.sb
-  port: 2086
-  uuid: e9e3cc13-db48-4cc1-8c24-7626439a5339
-  skip-cert-verify: true
-  alterId: 0
-  cipher: auto
-  ws-opts:
-    headers:
-      Host: ip1.1789034.xyz
-    path: github.com/Alvin9999
-- name: ~6ms | 🏁RELAY-23.227.38.22-1448
-  server: 23.227.38.22
-  port: 443
-  type: vmess
-  uuid: c5a2d7b8-bf84-4f97-8577-b9b87f2baaf7
-  alterId: 0
-  cipher: auto
-  tls: true
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /AUIKN8AU
-    headers:
-      Host: oplg1.cfcdn2.xyz
-- name: '~6ms | 美国 038 #2'
-  type: vmess
-  network: ws
-  server: 104.16.199.1
-  port: 443
-  uuid: 45202b35-eae3-4e34-84af-b42060fb9187
-  skip-cert-verify: false
-  tls: true
-  alterId: 0
-  cipher: auto
-  ws-opts:
-    headers:
-      Host: ioi.xxioixx.tk
-    path: /
 - alterId: 0
   cipher: auto
-  name: ~6ms | 🇺🇸US_338|72KB/s|M003-260806
+  name: 77ms | 🇺🇸US_239|75KB/s|M003-260806
   network: ws
   port: 8443
   server: 188.114.96.3
@@ -612,134 +161,32 @@ proxies:
     path: /lMnsZUN4/
   xudp: true
   servername: v2ray1.dozapp.xyz
-- name: ~6ms | 美国 157
-  type: trojan
-  network: ws
-  server: 104.17.121.71
-  port: 443
-  password: humanity
-  skip-cert-verify: false
-  sni: www.calmlunch.com
-  ws-opts:
-    headers:
-      Host: www.calmlunch.com
-    path: /assignment
-- name: ~6ms | 美国 745
-  type: vmess
-  network: ws
-  server: 104.19.21.230
-  port: 2086
-  uuid: e9e3cc13-db48-4cc1-8c24-7626439a5339
-  skip-cert-verify: true
-  alterId: 0
-  cipher: auto
-  ws-opts:
-    headers:
-      Host: ip14.freegradely.xyz
-    path: github.com/Alvin9999
-- name: ~6ms | 美国 970
-  type: vmess
-  network: ws
-  server: bestcf.030101.xyz
-  port: 80
-  uuid: f8975871-a7a0-4906-8835-a23c1258ca1e
-  skip-cert-verify: true
-  tls: true
-  alterId: 0
-  cipher: auto
-  ws-opts:
-    headers:
-      Host: google.whatsapp.snapp.torob.basalam.zula.uplaod-music.ir.
-    path: /
-- type: vmess
-  name: ~6ms | 美国079
-  ws-opts:
-    path: opfr1.v2rayfree1.xyz
-  server: 162.159.128.7
-  port: '443'
-  uuid: 4612618c-24cd-4379-9924-cfdf3d61fa5a
+- alpn:
+  - ''
   alterId: '0'
   cipher: auto
+  name: 86ms | 🇺🇸US_216|189KB/s|M003-260806
   network: ws
-  tls: true
-- name: ~6ms | 🇺🇸 US 1550 → tg@nicevpn123
-  server: 104.19.45.0
-  port: 2095
-  type: vmess
-  uuid: 7a737f41-b792-4260-94ff-3d864da67b80
-  alterId: 0
-  cipher: auto
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /
-  udp: true
-- name: ~6ms | 美国 109
-  type: trojan
-  network: ws
-  server: 162.159.12.212
-  port: 443
-  password: eeb6823c-b926-4ea2-866a-5542edd26e59
+  port: 8443
+  server: 104.16.0.1
   skip-cert-verify: false
-  sni: tjsp.hhxaf.cc.cd
-  client-fingerprint: chrome
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
   ws-opts:
     headers:
-      Host: tjsp.hhxaf.cc.cd
-    path: /
-- name: ~6ms | trojan-11668
-  password: humanity
-  port: 443
-  server: 104.16.72.41
-  skip-cert-verify: false
-  sni: www.calmlunch.com
-  type: trojan
-  udp: true
-- name: ~6ms | 🏁RELAY-154.92.9.191-7859
-  server: 154.92.9.191
-  port: 80
-  type: vmess
-  uuid: dd41b5cb-b72e-4a8c-c75a-3ecc928d6eb3
-  alterId: 0
-  cipher: auto
-  tls: false
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /blue
-- name: ~6ms | 🏁RELAY-172.67.103.86-7741
-  server: 172.67.103.86
-  port: 2095
-  type: vmess
-  uuid: 417d27fb-cb93-3bd8-9bf7-71cd91319821
-  alterId: 0
-  cipher: auto
-  tls: false
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /hgcefomn
-- name: ~6ms | 🇺🇸 US 1670 → tg@nicevpn123
-  server: 104.19.44.203
-  port: 8080
-  type: vmess
-  uuid: 3fdf9d48-578a-42dc-9fdd-0dfcefa3d0c5
-  alterId: 0
-  cipher: auto
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /?ed=2048&Telegram🇨🇳�@WangCai_8
-  udp: true
+      Host: v2ray1.dozapp.xyz
+    path: /lMnsZUN4/
+  xudp: true
+  servername: v2ray1.dozapp.xyz
 - alterId: 0
   cipher: auto
   client-fingerprint: chrome
-  name: ~6ms | qilan.de | US VMESS 26063 | 22.3MB/S HOST
+  name: 90ms | qilan.de | US Louis Downtown | 40.1MB/S HOST
   network: ws
   port: 8443
-  server: 104.21.57.84
+  server: 172.64.80.1
   servername: v2ray1.dozapp.xyz
   skip-cert-verify: false
   sni: v2ray1.dozapp.xyz
@@ -751,19 +198,152 @@ proxies:
     headers:
       Host: v2ray1.dozapp.xyz
     path: /lMnsZUN4/
-- name: ~6ms | 🏁RELAY-104.31.16.28-8067
-  server: 104.31.16.28
+- alpn:
+  - ''
+  alterId: '0'
+  cipher: auto
+  name: 102ms | 🇺🇸US_301|180KB/s|M003-260806
+  network: ws
+  port: 8443
+  server: 104.27.0.1
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  ws-opts:
+    headers:
+      Host: v2ray1.dozapp.xyz
+    path: /lMnsZUN4/
+  xudp: true
+  servername: v2ray1.dozapp.xyz
+- alpn:
+  - ''
+  alterId: '0'
+  cipher: auto
+  name: 189ms | 🇺🇸US_299|165KB/s|M003-260806
+  network: ws
+  port: 8443
+  server: 104.24.0.1
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  ws-opts:
+    headers:
+      Host: v2ray1.dozapp.xyz
+    path: /lMnsZUN4/
+  xudp: true
+  servername: v2ray1.dozapp.xyz
+- name: '494ms | 美国 071 #2'
+  type: vmess
+  network: ws
+  server: 104.17.77.77
+  port: 8443
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  skip-cert-verify: true
+  tls: true
+  alterId: 0
+  cipher: auto
+  ws-opts:
+    headers:
+      Host: v2ray1.dozapp.xyz
+    path: /lMnsZUN4/
+- name: ~17ms | 🇺🇸 US 1151 → tg@nicevpn123
+  server: slime-rhinestone-spy.glitch.me
+  port: 443
+  type: vmess
+  uuid: 83a5c82d-a047-418e-9ad9-6ce8c5aaba59
+  alterId: 0
+  cipher: auto
+  tls: true
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /83a5c82d-a047-418e-9ad9-6ce8c5aaba59-vmess
+    headers:
+      Host: slime-rhinestone-spy.glitch.me
+  udp: true
+- name: ~17ms | 🇺🇸 US 595 → tg@nicevpn123
+  server: best-charm-pediatrician.glitch.me
+  port: 443
+  type: vmess
+  uuid: 1d5fb496-19fb-48fb-9880-a147326dee62
+  alterId: 0
+  cipher: auto
+  tls: true
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /1d5fb496-19fb-48fb-9880-a147326dee62-vmess
+    headers:
+      Host: best-charm-pediatrician.glitch.me
+  udp: true
+- name: ~17ms | 🏁RELAY-104.25.188.126-8093
+  server: 104.25.188.126
+  port: 443
+  type: vmess
+  uuid: 824c58b1-65ba-4680-a609-663a000dbb92
+  alterId: 0
+  cipher: auto
+  tls: true
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /wss13889
+- name: ~17ms | 美国 417
+  type: vmess
+  network: ws
+  server: gov.uk
+  port: 443
+  uuid: 77848824-93b7-4b89-ffd0-e91afff406ce
+  skip-cert-verify: true
+  tls: true
+  alterId: 0
+  cipher: auto
+  ws-opts:
+    headers:
+      Host: zheshiscp.com
+    path: /77848824
+- name: ~17ms | 美国_🇺🇸_youtube@资源分享师_US_147
+  password: MITIVPN
+  port: 443
+  server: 199.232.78.101
+  skip-cert-verify: true
+  sni: ssl.fastly.com
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      Host: mitivpn---ss--s---mitivpn-11s.global.ssl.fastly.net
+    path: '@mehrosaboran'
+- name: ~17ms | 🇺🇸 US 112 → tg@nicevpn123
+  server: 104.21.225.55
   port: 80
   type: vmess
-  uuid: 8abe9496-5e24-4e49-b566-dcf86116017d
+  uuid: 7022982f-da4c-48c9-c660-b2315abdcf7e
+  alterId: 0
+  cipher: auto
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+  udp: true
+- name: ~17ms | 🏁RELAY-162.159.242.211-7805
+  server: 162.159.242.211
+  port: 2095
+  type: vmess
+  uuid: 417d27fb-cb93-3bd8-9bf7-71cd91319821
   alterId: 0
   cipher: auto
   tls: false
   skip-cert-verify: false
   network: ws
   ws-opts:
-    path: /i99LgvSaslbsPLLQQ7j6Z
-- name: '~6ms | 美国 414 #2'
+    path: /hgcefomn
+- name: '~17ms | 美国 414 #2'
   type: vmess
   network: ws
   server: 104.16.217.241
@@ -777,1340 +357,31 @@ proxies:
     headers:
       Host: nelly.homes
     path: /linkvws
-- name: '~6ms | 英国 013 #2'
-  type: vmess
-  network: ws
-  server: 45.85.118.88
-  port: 443
-  uuid: ee30d3ff-da14-4ea8-bcd2-02e8ee3667de
-  skip-cert-verify: true
-  tls: true
-  alterId: 0
-  cipher: auto
-  ws-opts:
-    headers:
-      Host: hstr1675520106270.aidapp.life
-    path: /aidapp.lifevws
 - alterId: 0
   cipher: auto
-  country: 🇺🇸US
-  h2-opts: {}
-  http-opts: {}
-  name: ~6ms | 🏴‍☠_3Relay_🇺🇸US-🇺🇸US_1180|6.7MB/s|X
+  name: ~17ms | 🇯🇵日本JP065 0.77MB/s纯净 TG@jcnode
   network: ws
   port: 443
-  server: 192.200.160.199
-  servername: ous3.dean52.top
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  uuid: f08369d1-5ee7-4b16-d786-30bce12fc33c
-  ws-opts:
-    headers:
-      HOST: ous3.dean52.top
-    path: /f08369d1-5ee7-4b16-d786-30bce12fc33c
-- name: ~6ms | 美国 427
-  type: vmess
-  network: ws
-  server: gur.gov.ua
-  port: 443
-  uuid: fa2ad4c5-63ba-45f0-8926-12fcce49ded1
-  skip-cert-verify: true
-  tls: true
-  alterId: 0
-  cipher: auto
-  ws-opts:
-    headers:
-      Host: ru.sxmzkfyy.com
-    path: /VK4yTEQZ/
-- name: ~6ms | 美国 142
-  type: trojan
-  network: ws
-  server: 104.18.152.77
-  port: 443
-  password: humanity
-  skip-cert-verify: false
-  sni: www.ignitelimit.com
-  ws-opts:
-    headers:
-      Host: www.ignitelimit.com
-    path: /assignment
-- name: ~6ms | 🇺🇸 US 1221 → tg@nicevpn123
-  server: 104.16.43.217
-  port: 2082
-  type: vmess
-  uuid: 753443e5-052c-4476-9cfa-3f434ff2f986
-  alterId: 0
-  cipher: auto
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /ws?ed=2048
-  udp: true
-- name: ~6ms | 🏁RELAY-141.193.213.10-0102
-  server: 141.193.213.10
-  port: 443
-  type: vmess
-  uuid: 615a1285-5848-42a1-9859-d4cb37b1fbd8
-  alterId: 0
-  cipher: auto
-  tls: true
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /share
-    headers:
-      Host: us.awsbest.com
-- name: ~6ms | 🇺🇸 US 1301 → tg@nicevpn123
-  server: 104.16.192.138
-  port: 443
-  type: trojan
-  password: 4732adfa16c6450bbef87264e41332db
-  sni: jobscareerforlawyers.com
-  skip-cert-verify: true
-  udp: true
-- name: '~6ms | 美国 399 #2'
-  type: vmess
-  network: ws
-  server: 104.21.46.63
-  port: 443
-  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
-  skip-cert-verify: true
-  tls: true
-  alterId: 0
-  cipher: auto
-  ws-opts:
-    headers:
-      Host: marien.motorcycles
-    path: /linkvws
-- name: ~6ms | 🇺🇸 US 1944 → tg@nicevpn123
-  server: 104.19.44.60
-  port: 80
-  type: vmess
-  uuid: 1cfaad16-d2ba-4c49-af07-d7b9f11f43d0
-  alterId: 0
-  cipher: auto
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /xn--mes53ddysu0o3gl
-  udp: true
-- name: ~6ms | 🇺🇸 US 1649 → tg@nicevpn123
-  server: 172.67.192.20
-  port: 443
-  type: ss
-  cipher: aes-128-gcm
-  password: g12sQi#ss#&1
-  plugin: v2ray-plugin
-  plugin-opts:
-    mode: websocket
-    host: j3.pplo.online
-    path: ''
-    tls: false
-    mux: false
-    skip-cert-verify: true
-  udp: true
-- name: ~6ms | 美国 148
-  type: trojan
-  network: ws
-  server: 104.19.64.105
-  port: 443
-  password: humanity
-  skip-cert-verify: false
-  sni: www.calmlunch.com
-  ws-opts:
-    headers:
-      Host: www.calmlunch.com
-    path: /assignment
-- name: ~6ms | trojan-232939919
-  password: MiTiVPN
-  port: 443
-  server: 172.66.40.99
-  skip-cert-verify: false
-  sni: flll-mitivpn--mitivpn--mitivpn---mitivpn--mitivpn--mitivpn.kingnetwork.ir
-  type: trojan
-  udp: true
-- name: ~6ms | 未知_🏳️_youtube@资源分享师_ZZ_174
-  password: humanity
-  port: 443
-  server: join-telegram-channel.tirexnet.kdns.fr
-  skip-cert-verify: true
-  sni: www.ignitelimit.com
-  type: trojan
-  udp: true
-  ws-opts:
-    path: /assignment
-- name: ~6ms | 🏁RELAY-104.19.223.127-8145
-  server: 104.19.223.127
-  port: 8880
-  type: vmess
-  uuid: 4b5e4565-322f-4223-a891-78a84f189726
-  alterId: 0
-  cipher: auto
-  tls: false
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /GdtYWlsLmNvbSJ9LCJjb3V
-- name: ~6ms | 🏁RELAY-104.21.91.112-1349
-  server: hk80.sanfen001.pics
-  port: 80
-  type: vmess
-  uuid: 80e94af6-e42a-4dbc-8f4b-c5f99bf97d3d
-  alterId: 0
-  cipher: auto
-  tls: false
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /zh-cn/download
-    headers:
-      Host: hk80.sanfen001.pics
-- name: ~6ms | 🏁RELAY-188.114.99.9-0082
-  server: 188.114.99.9
-  port: 443
-  type: vmess
-  uuid: 40d496a6-ceeb-4096-baeb-4cc52b205621
-  alterId: 0
-  cipher: auto
-  tls: true
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /ECTCJ0DF
-    headers:
-      Host: lg1.trump2023.us
-- name: ~6ms | 🇺🇸 US 1209 → tg@nicevpn123
-  server: 104.19.45.139
-  port: 2095
-  type: vmess
-  uuid: 7a737f41-b792-4260-94ff-3d864da67b80
-  alterId: 0
-  cipher: auto
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /
-  udp: true
-- name: ~6ms | 🇺🇸 US 1933 → tg@nicevpn123
-  server: 104.19.44.2
-  port: 80
-  type: vmess
-  uuid: 1cfaad16-d2ba-4c49-af07-d7b9f11f43d0
-  alterId: 0
-  cipher: auto
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /xn--mes53ddysu0o3gl
-  udp: true
-- name: ~6ms | 🏁RELAY-104.31.16.32-8047
-  server: 104.31.16.32
-  port: 80
-  type: vmess
-  uuid: 8abe9496-5e24-4e49-b566-dcf86116017d
-  alterId: 0
-  cipher: auto
-  tls: false
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /i99LgvSaslbsPLLQQ7j6Z
-- name: ~6ms | 🇺🇸 US 1999 → tg@nicevpn123
-  server: 104.19.44.34
-  port: 80
-  type: vmess
-  uuid: 1cfaad16-d2ba-4c49-af07-d7b9f11f43d0
-  alterId: 0
-  cipher: auto
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /xn--mes53ddysu0o3gl
-  udp: true
-- name: ~6ms | 🇺🇸 US 469 → tg@nicevpn123
-  server: 104.16.40.52
-  port: 2082
-  type: vmess
-  uuid: 37d8c992-6170-40e9-89dd-e9a2647223f8
-  alterId: 0
-  cipher: auto
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /ws?ed=2048
-  udp: true
-- name: ~6ms | IT 9 → tg@nicevpn123
-  server: 188.114.97.3
-  port: 443
-  type: vmess
-  uuid: c875aa67-e59f-4147-89c8-c0bf7b0e12bf
-  alterId: 0
-  cipher: auto
-  tls: true
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /vmess
-    headers:
-      Host: nl1-vmess.sshmax.xyz
-  udp: true
-- name: ~6ms | 🏁RELAY-104.27.0.1-0265
-  server: 104.27.0.1
-  port: 8443
-  type: vmess
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-  alterId: 0
-  cipher: auto
-  tls: true
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: v2ray1.dozapp.xyz
-- name: ~6ms | 美国 090
-  type: trojan
-  network: ws
-  server: 172.64.53.74
-  port: 443
-  password: eeb6823c-b926-4ea2-866a-5542edd26e59
-  skip-cert-verify: false
-  sni: hhcm.hhxaf.cc.cd
-  client-fingerprint: chrome
-  ws-opts:
-    headers:
-      Host: hhcm.hhxaf.cc.cd
-    path: /
-- alterId: 0
-  cipher: auto
-  name: ~6ms | 🇺🇸美国US044 1.81MB/s中性 TG@jcnode
-  network: ws
-  port: 443
-  server: US032013.ssgreen.org
+  server: JP032005.ssgreen.org
   tls: true
   type: vmess
   udp: true
-  uuid: 4f76458c-d555-4bd5-a610-31324685251a
+  uuid: 76300142-1d82-4eb6-9ded-1ddf60120497
   ws-opts:
     path: /wes
-- name: ~6ms | 🏁RELAY-172.67.175.148-2346
-  server: namer-us-sea-01-edgecast.qdns.live
-  port: 2053
-  type: vmess
-  uuid: 94898122-6f57-3272-8ccf-87ab366b29ed
-  alterId: 0
-  cipher: auto
-  tls: true
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: namer-us-sea-01-edgecast.qdns.live
-- name: ~6ms | 🏁RELAY-172.67.73.208-1554
-  server: get.tech
-  port: 80
-  type: vmess
-  uuid: 8763e625-929a-43da-b7bf-7e7bc2e57615
-  alterId: 0
-  cipher: auto
-  tls: false
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /shared
-    headers:
-      Host: lv.awsbest.com
-- name: ~6ms | 🏁RELAY-104.31.16.41-8035
-  server: 104.31.16.41
-  port: 80
-  type: vmess
-  uuid: 8abe9496-5e24-4e49-b566-dcf86116017d
-  alterId: 0
-  cipher: auto
-  tls: false
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /i99LgvSaslbsPLLQQ7j6Z
-- name: '~6ms | 美国 170 #2'
-  type: vmess
-  network: ws
-  server: 104.19.3.12
+- name: ~17ms | 美国_🇺🇸_youtube@资源分享师_US_3
+  password: MITIVPN
   port: 443
-  uuid: 9e6ceeff-2546-3690-ac00-6fcdf31dec94
+  server: 167.82.76.7
   skip-cert-verify: true
-  tls: true
-  alterId: 0
-  cipher: auto
-  ws-opts:
-    headers:
-      Host: v2fly.samrt.website
-    path: /chcar
-- client-fingerprint: chrome
-  name: ~6ms | 🇫🇷法国FR005 1.22MB/s中性 TG@jcnode
-  network: ws
-  password: humanity
-  port: 443
-  server: 172.67.188.109
-  servername: www.ignitelimit.com
-  skip-cert-verify: false
-  sni: www.ignitelimit.com
+  sni: ssl.fastly.com
   type: trojan
   udp: true
   ws-opts:
     headers:
-      User-Agent: Mozilla/5.0 (Linux; Android 7.0; SM-J730GM Build/NRD90M) AppleWebKit/537.36
-        (KHTML, like Gecko) Chrome/63.0.3239.111 Mobile Safari/537.36
-    path: /assignment
-- name: ~6ms | 🇺🇸 US 61 → tg@nicevpn123
-  server: 104.19.45.34
-  port: 2095
-  type: vmess
-  uuid: 7a737f41-b792-4260-94ff-3d864da67b80
-  alterId: 0
-  cipher: auto
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /
-  udp: true
-- name: ~6ms | 荷兰 019
-  type: vmess
-  network: ws
-  server: 45.142.120.190
-  port: 2082
-  uuid: 3f638f34-8dba-4186-bc43-2716a7ddd4be
-  skip-cert-verify: true
-  alterId: 0
-  cipher: auto
-  ws-opts:
-    headers:
-      Host: yellow-paper-029c.yvonna.workers.dev
-    path: /
-- name: ~6ms | 🏁RELAY-147.185.161.169-7912
-  server: 147.185.161.169
-  port: 443
-  type: vmess
-  uuid: 824c58b1-65ba-4680-a609-663a000dbb92
-  alterId: 0
-  cipher: auto
-  tls: true
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /wss13889
-- name: ~6ms | 美国 426
-  type: vmess
-  network: ws
-  server: shop-bmw.fr
-  port: 443
-  uuid: 615ace5c-fbff-11ee-90d7-53e8e3b3c771
-  skip-cert-verify: true
-  tls: true
-  alterId: 0
-  cipher: auto
-  ws-opts:
-    headers:
-      Host: shop-bmw.fr
-    path: /vpnjantit/ua3.vpnjantit.com
-- name: ~6ms | 🏁RELAY-154.92.9.73-7840
-  server: 154.92.9.73
-  port: 443
-  type: vmess
-  uuid: dd41b5cb-b72e-4a8c-c75a-3ecc928d6eb3
-  alterId: 0
-  cipher: auto
-  tls: true
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /blue
-- name: ~6ms | 🏁RELAY-203.30.188.189-1532
-  server: 203.30.188.189
-  port: 443
-  type: vmess
-  uuid: 56a2188b-2ab7-402c-b9b8-34847fdf0958
-  alterId: 0
-  cipher: auto
-  tls: true
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /5QNROSRV
-    headers:
-      Host: oplg1.zhujicn2.com
-- name: '~6ms | 美国 407 #2'
-  type: vmess
-  network: grpc
-  server: 104.18.219.67
-  port: 2087
-  uuid: 08ec6a06-8c15-4069-a781-8c725a30b7e7
-  skip-cert-verify: true
-  tls: true
-  alterId: 0
-  cipher: auto
-- name: ~6ms | 🇺🇸 US 168 → tg@nicevpn123
-  server: 104.19.49.13
-  port: 443
-  type: vmess
-  uuid: 5840ab2d-ab59-4eb0-9dea-122d0fbbd2d9
-  alterId: 0
-  cipher: auto
-  tls: true
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /
-  udp: true
-- name: ~6ms | 🇺🇸 US 2008 → tg@nicevpn123
-  server: 104.19.44.226
-  port: 80
-  type: vmess
-  uuid: 1cfaad16-d2ba-4c49-af07-d7b9f11f43d0
-  alterId: 0
-  cipher: auto
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /xn--mes53ddysu0o3gl
-  udp: true
-- alpn:
-  - http/1.1
-  client-fingerprint: chrome
-  name: ~6ms | 🇫🇷FR_181|954KB/s|M003-260806
-  network: ws
-  password: e7TTceggMwUMg+aFN:F4
-  port: 443
-  server: 188.114.97.0
-  skip-cert-verify: false
-  sni: Apkd964o1oghltGhhT0L0oF.PAGEs.DeV
-  type: trojan
-  udp: true
-  ws-opts:
-    headers:
-      User-Agent: Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML,
-        like Gecko) Chrome/70.0.3538.102 Safari/537.36
-    path: /tr/K6yFgCX8e93ySqOO4K?ed
-- name: ~6ms | 美国 069
-  type: vmess
-  network: ws
-  server: singapore.com
-  port: 2095
-  uuid: 18d96190-c10f-448f-a82a-2d36df5c3cde
-  skip-cert-verify: true
-  tls: false
-  alterId: 0
-  cipher: auto
-  ws-opts:
-    headers:
-      Host: ip20.6016725.xyz
-    path: /github.com/Alvin9999
-- name: ~6ms | 🇺🇸 US 1868 → tg@nicevpn123
-  server: 104.19.45.202
-  port: 2095
-  type: vmess
-  uuid: 7a737f41-b792-4260-94ff-3d864da67b80
-  alterId: 0
-  cipher: auto
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /
-  udp: true
-- name: ~6ms | 🏁RELAY-190.93.246.41-7607
-  server: 190.93.246.41
-  port: 443
-  type: vmess
-  uuid: 824c58b1-65ba-4680-a609-663a000dbb92
-  alterId: 0
-  cipher: auto
-  tls: true
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /wss13889
-- name: ~6ms | 🏁RELAY-203.30.191.8-2007
-  server: 203.30.191.8
-  port: 443
-  type: vmess
-  uuid: c5a2d7b8-bf84-4f97-8577-b9b87f2baaf7
-  alterId: 0
-  cipher: auto
-  tls: true
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /AUIKN8AU
-- name: ~6ms | trojan-222616514
-  password: MiTiVPN
-  port: 443
-  server: 172.64.146.59
-  skip-cert-verify: true
-  sni: hk1-mitivpn--mitivpn--mitivpn---mitivpn--mitivpn--mitivpn.kingnetwork.ir
-  type: trojan
-  udp: true
-- name: ~6ms | 🏁RELAY-154.92.9.162-7865
-  server: 154.92.9.162
-  port: 80
-  type: vmess
-  uuid: dd41b5cb-b72e-4a8c-c75a-3ecc928d6eb3
-  alterId: 0
-  cipher: auto
-  tls: false
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /blue
-- name: '~6ms | 巴西 009 #2'
-  type: vmess
-  network: ws
-  server: 188.114.97.110
-  port: 443
-  uuid: 9e6ceeff-2546-3690-ac00-6fcdf31dec94
-  skip-cert-verify: true
-  tls: true
-  alterId: 0
-  cipher: auto
-  ws-opts:
-    headers:
-      Host: v2fly.samrt.website
-    path: /
-- name: ~6ms | 🏁RELAY-172.67.131.245-7731
-  server: 172.67.131.245
-  port: 80
-  type: vmess
-  uuid: 0b65bb06-6b28-487a-8e3c-820dda51e977
-  alterId: 0
-  cipher: chacha20-poly1305
-  tls: false
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /dT9s3HqgZeD3eApzDAfhOHq
-- name: ~6ms | 🏁RELAY-104.25.235.38-8089
-  server: 104.25.235.38
-  port: 443
-  type: vmess
-  uuid: b3a21def-5fcc-47a8-a6a0-a34e29d5288a
-  alterId: 0
-  cipher: auto
-  tls: true
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /wss51068
-- name: ~6ms | 未知_🏳️_youtube@资源分享师_ZZ_115
-  password: humanity
-  port: 443
-  server: 104.16.174.14
-  skip-cert-verify: true
-  sni: www.ignitelimit.com
-  type: trojan
-  udp: true
-  ws-opts:
-    path: /assignment
-- name: ~6ms | 🇺🇸 US 1652 → tg@nicevpn123
-  server: 104.19.45.68
-  port: 2095
-  type: vmess
-  uuid: 7a737f41-b792-4260-94ff-3d864da67b80
-  alterId: 0
-  cipher: auto
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /
-  udp: true
-- name: ~6ms | 🇺🇸 US 1534 → tg@nicevpn123
-  server: 104.20.39.36
-  port: 80
-  type: vmess
-  uuid: bdc7d7c5-be05-3db8-93e9-4d4157bfaa17
-  alterId: 0
-  cipher: auto
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /dabai.in363920
-  udp: true
-- name: ~6ms | 未知_🏳️_youtube@资源分享师_ZZ_169
-  password: humanity
-  port: 443
-  server: 104.18.15.230
-  skip-cert-verify: true
-  sni: www.ignitelimit.com
-  type: trojan
-  udp: true
-  ws-opts:
-    path: /assignment
-- name: ~6ms | 🏁RELAY-104.26.4.57-2483
-  server: russia.com
-  port: 8080
-  type: vmess
-  uuid: 4b05abf5-c68d-4ffc-915f-add2f3786dca
-  alterId: 0
-  cipher: auto
-  tls: false
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /api/v3/download.getFile
-    headers:
-      Host: russia.com
-- name: ~6ms | 美国 164
-  type: trojan
-  network: ws
-  server: www.calmlunch.com
-  port: 443
-  password: humanity
-  sni: www.calmlunch.com
-  ws-opts:
-    headers:
-      Host: www.calmlunch.com
-    path: /assignment
-- name: ~6ms | 🏁RELAY-154.92.9.3-7848
-  server: 154.92.9.3
-  port: 80
-  type: vmess
-  uuid: dd41b5cb-b72e-4a8c-c75a-3ecc928d6eb3
-  alterId: 0
-  cipher: auto
-  tls: false
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /blue
-- name: ~6ms | 美国 204
-  type: trojan
-  network: ws
-  server: 172.67.155.199
-  port: 443
-  password: humanity
-  sni: www.calmloud.com
-  client-fingerprint: ios
-  ws-opts:
-    headers:
-      Host: www.calmloud.com
-    path: /assignment
-- name: ~6ms | 🇺🇸 US 441 → tg@nicevpn123
-  server: 104.16.61.8
-  port: 80
-  type: vmess
-  uuid: 05641cf5-58d2-4ba4-a9f1-b3cda0b1fb1d
-  alterId: 0
-  cipher: auto
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /obdii.cfd/linkws
-  udp: true
-- name: ~6ms | 🏁RELAY-154.92.9.58-7845
-  server: 154.92.9.58
-  port: 80
-  type: vmess
-  uuid: dd41b5cb-b72e-4a8c-c75a-3ecc928d6eb3
-  alterId: 0
-  cipher: auto
-  tls: false
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /blue
-- name: ~6ms | 未知_🏳️_youtube@资源分享师_ZZ_141
-  password: humanity
-  port: 443
-  server: 104.18.152.233
-  skip-cert-verify: true
-  sni: www.ignitelimit.com
-  type: trojan
-  udp: true
-  ws-opts:
-    path: /assignment
-- name: ~6ms | 🏁RELAY-154.92.9.132-7871
-  server: 154.92.9.132
-  port: 443
-  type: vmess
-  uuid: dd41b5cb-b72e-4a8c-c75a-3ecc928d6eb3
-  alterId: 0
-  cipher: auto
-  tls: true
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /blue
-- name: ~6ms | 美国 612
-  type: vmess
-  network: ws
-  server: cf.090227.xyz
-  port: 443
-  uuid: 290cc691-3ac6-4387-98a1-25c8eb8ca2ea
-  skip-cert-verify: true
-  tls: true
-  alterId: 0
-  cipher: auto
-  ws-opts:
-    headers:
-      Host: sgal.dagrate.eu.org
-    path: /
-- name: ~6ms | 🏁RELAY-154.92.9.56-7846
-  server: 154.92.9.56
-  port: 80
-  type: vmess
-  uuid: dd41b5cb-b72e-4a8c-c75a-3ecc928d6eb3
-  alterId: 0
-  cipher: auto
-  tls: false
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /blue
-- name: '~6ms | 英国 024 #2'
-  type: vmess
-  network: ws
-  server: 217.163.76.147
-  port: 443
-  uuid: 05641cf5-58d2-4ba4-a9f1-b3cda0b1fb1d
-  skip-cert-verify: true
-  tls: true
-  alterId: 0
-  cipher: auto
-  ws-opts:
-    headers:
-      Host: e130917c-1b58-4136-b2d9-76dc920e0add.add97ee8-0f14-48a3-b2cd-979c56742e64.loseyourip.com
-    path: /
-- name: '~6ms | 美国 360 #2'
-  type: vmess
-  network: ws
-  server: 172.67.152.214
-  port: 443
-  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
-  skip-cert-verify: true
-  tls: true
-  alterId: 0
-  cipher: auto
-  ws-opts:
-    headers:
-      Host: meroiy.icu
-    path: /linkvws
-- name: ~6ms | 美国 212
-  type: trojan
-  network: ws
-  server: 104.18.152.143
-  port: 443
-  password: humanity
-  skip-cert-verify: false
-  sni: www.ignitelimit.com
-  ws-opts:
-    headers:
-      Host: www.ignitelimit.com
-    path: /assignment
-- name: ~6ms | 荷兰 001
-  type: trojan
-  network: ws
-  server: 188.164.248.122
-  port: 443
-  password: c206d543-023d-46cc-9d5a-1f0f2fc16323
-  sni: space.byu.id.yxls.eu.cc
-  ws-opts:
-    headers:
-      Host: space.byu.id.yxls.eu.cc
-    path: /in-pdr
-- name: ~6ms | 🇺🇸 US 1462 → tg@nicevpn123
-  server: 104.21.225.126
-  port: 80
-  type: vmess
-  uuid: 7022982f-da4c-48c9-c660-b2315abdcf7e
-  alterId: 0
-  cipher: auto
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /
-  udp: true
-- name: ~6ms | 🇺🇸 US 927 → tg@nicevpn123
-  server: 104.19.45.162
-  port: 2095
-  type: vmess
-  uuid: 7a737f41-b792-4260-94ff-3d864da67b80
-  alterId: 0
-  cipher: auto
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /
-  udp: true
-- name: ~6ms | 🏁RELAY-104.24.255.191-8097
-  server: 104.24.255.191
-  port: 443
-  type: vmess
-  uuid: 824c58b1-65ba-4680-a609-663a000dbb92
-  alterId: 0
-  cipher: auto
-  tls: true
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /wss13889
-- name: ~6ms | 未知_🏳️_youtube@资源分享师_ZZ_76
-  password: humanity
-  port: 443
-  server: 104.18.152.175
-  skip-cert-verify: true
-  sni: www.ignitelimit.com
-  type: trojan
-  udp: true
-  ws-opts:
-    headers:
-      Host: www.ignitelimit.com
-    path: /assignment
-- name: ~6ms | 🇺🇸 US 928 → tg@nicevpn123
-  server: 104.19.45.60
-  port: 2082
-  type: vmess
-  uuid: f1c67059-9b50-4866-bc0c-a7288c1b920a
-  alterId: 0
-  cipher: auto
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /ws?ed=2048
-  udp: true
-- alterId: 0
-  cipher: auto
-  name: ~6ms | 🇩🇪德国DE130 测速未知中性 TG@jcnode
-  network: ws
-  port: 443
-  server: 172.64.146.232
-  servername: renderer-stream-2-62.mirra.now
-  tls: true
-  type: vmess
-  uuid: db50a20e-7ff5-4e70-948f-17cc9ca7c154
-  ws-opts:
-    headers:
-      Host: renderer-stream-2-62.mirra.now
-    path: /api/v1/gpu-stream/socket
-- name: ~6ms | 🏁RELAY-104.21.79.246-8115
-  server: 104.21.79.246
-  port: 443
-  type: trojan
-  password: e35026da-e985-49ca-b43b-276062a535a6
-  sni: notdirect.howhealthyistoomajreally.homes
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /ilb9fuWfuqWDjlQrGCkIH66kMFPa
-    headers:
-      Host: notdirect.howhealthyistoomajreally.homes
-- name: ~6ms | 美国 627
-  type: vmess
-  network: ws
-  server: 104.21.42.243
-  port: 443
-  uuid: d13fc2f5-3e05-4795-81eb-44143a09e552
-  skip-cert-verify: true
-  tls: true
-  alterId: 0
-  cipher: auto
-  ws-opts:
-    headers:
-      Host: sgfqkqmltcy.site
-    path: /
-- name: ~6ms | 美国 403
-  type: vmess
-  network: ws
-  server: 104.21.91.73
-  port: 443
-  uuid: 45f63e92-f782-4cac-84b8-e61cb5a5bfd0
-  skip-cert-verify: true
-  tls: true
-  alterId: 0
-  cipher: auto
-  ws-opts:
-    headers:
-      Host: adenc35.fixedlfoat.top
-    path: /linkws
-- name: ~6ms | 🇺🇸 US 730 → tg@nicevpn123
-  server: 104.16.43.246
-  port: 2082
-  type: vmess
-  uuid: 753443e5-052c-4476-9cfa-3f434ff2f986
-  alterId: 0
-  cipher: auto
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /ws?ed=2048
-  udp: true
-- name: ~6ms | 美国 171
-  type: trojan
-  network: ws
-  server: 104.16.174.36
-  port: 443
-  password: humanity
-  skip-cert-verify: false
-  sni: www.ignitelimit.com
-  ws-opts:
-    headers:
-      Host: www.ignitelimit.com
-    path: /assignment
-- alterId: 0
-  cipher: auto
-  client-fingerprint: chrome
-  name: ~6ms | qilan.de | US VMESS 68906 | 2.2MB/S HOST
-  network: ws
-  port: 8443
-  server: 172.67.161.144
-  servername: v2ray1.dozapp.xyz
-  skip-cert-verify: false
-  sni: v2ray1.dozapp.xyz
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-  ws-opts:
-    headers:
-      Host: v2ray1.dozapp.xyz
-    path: /lMnsZUN4/
-- name: ~6ms | 🏁RELAY-172.67.199.34-2197
-  server: 172.67.199.34
-  port: 80
-  type: vmess
-  uuid: 8b6dd709-4d4e-4b92-f542-54a676efbfe4
-  alterId: 0
-  cipher: auto
-  tls: false
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /shares
-- name: ~6ms | 🇺🇸 US 1183 → tg@nicevpn123
-  server: 104.19.49.154
-  port: 443
-  type: vmess
-  uuid: 5840ab2d-ab59-4eb0-9dea-122d0fbbd2d9
-  alterId: 0
-  cipher: auto
-  tls: true
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /
-  udp: true
-- name: ~6ms | 🏁RELAY-104.27.69.12-8080
-  server: 104.27.69.12
-  port: 2082
-  type: vmess
-  uuid: 0afb8b2c-149a-49a8-e90f-d77884ac922f
-  alterId: 0
-  cipher: auto
-  tls: false
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /blue
-- name: '~6ms | 美国 415 #2'
-  type: vmess
-  network: ws
-  server: 172.67.196.16
-  port: 443
-  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
-  skip-cert-verify: true
-  tls: true
-  alterId: 0
-  cipher: auto
-  ws-opts:
-    headers:
-      Host: kellie.makeup
-    path: /linkvws
-- name: ~6ms | 🇺🇸 US 1208 → tg@nicevpn123
-  server: 104.19.45.204
-  port: 2095
-  type: vmess
-  uuid: 7a737f41-b792-4260-94ff-3d864da67b80
-  alterId: 0
-  cipher: auto
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /
-  udp: true
-- name: ~6ms | 🇺🇸 US 1172 → tg@nicevpn123
-  server: 104.21.233.46
-  port: 80
-  type: vmess
-  uuid: 7022982f-da4c-48c9-c660-b2315abdcf7e
-  alterId: 0
-  cipher: auto
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /?ed=2048
-  udp: true
-- name: ~6ms | 🇺🇸 US 1512 → tg@nicevpn123
-  server: 104.19.45.103
-  port: 2095
-  type: vmess
-  uuid: 7a737f41-b792-4260-94ff-3d864da67b80
-  alterId: 0
-  cipher: auto
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /
-  udp: true
-- name: ~6ms | 🏁RELAY-188.114.99.11-0012
-  server: 188.114.99.11
-  port: 443
-  type: vmess
-  uuid: 17b2a313-37a0-4945-a8e4-e63375506b4a
-  alterId: 0
-  cipher: auto
-  tls: true
-  skip-cert-verify: false
-  servername: lg10.cfcdn1.xyz
-  network: ws
-  ws-opts:
-    path: /A2DJOPFT
-    headers:
-      Host: lg10.cfcdn1.xyz
-- name: ~6ms | 🇺🇸 US 86 → tg@nicevpn123
-  server: 104.19.45.174
-  port: 2095
-  type: vmess
-  uuid: 7a737f41-b792-4260-94ff-3d864da67b80
-  alterId: 0
-  cipher: auto
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /
-  udp: true
-- name: ~6ms | 🇺🇸 US 1995 → tg@nicevpn123
-  server: 104.19.44.121
-  port: 80
-  type: vmess
-  uuid: 1cfaad16-d2ba-4c49-af07-d7b9f11f43d0
-  alterId: 0
-  cipher: auto
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /xn--mes53ddysu0o3gl
-  udp: true
-- name: ~6ms | 🏁RELAY-172.67.79.117-4710
-  server: 172.67.79.117
-  port: 443
-  type: vmess
-  uuid: bd014532-1f8b-4d33-b79d-50131d8d4633
-  alterId: 0
-  cipher: auto
-  tls: true
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /vbje5ytgwfgdrhe
-    headers:
-      Host: www.998808.xyz
-- name: ~6ms | 美国 151
-  type: trojan
-  network: ws
-  server: www.speedtest.org
-  port: 443
-  password: humanity
-  skip-cert-verify: false
-  sni: www.ignitelimit.com
-  ws-opts:
-    headers:
-      Host: www.ignitelimit.com
-    path: /assignment
-- name: '~6ms | 美国 379 #2'
-  type: vmess
-  network: ws
-  server: 172.67.155.82
-  port: 443
-  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
-  skip-cert-verify: true
-  tls: true
-  alterId: 0
-  cipher: auto
-  ws-opts:
-    headers:
-      Host: kristin.makeup
-    path: /linkvws
-- name: '~6ms | 巴西 001 #2'
-  type: vmess
-  network: ws
-  server: 188.114.96.145
-  port: 80
-  uuid: 43dcdce1-3cea-4193-bc8d-90b92071d779
-  skip-cert-verify: true
-  tls: true
-  alterId: 0
-  cipher: auto
-  ws-opts:
-    headers:
-      Host: tr1-smart.adelping.com
-    path: /?BIA_TELEGRAM
-- name: ~6ms | 美国 016
-  type: vmess
-  network: ws
-  server: 162.159.130.208
-  port: 8080
-  uuid: 55021a7c-bd6c-418e-be95-ceac8ba27b45
-  tls: false
-  alterId: 0
-  cipher: auto
-  ws-opts:
-    headers:
-      Host: widescreen-instruction-breakdown-postage.trycloudflare.com
-    path: 55021a7c-bd6c-418e-be95-ceac8ba27b45-vm
-- name: ~6ms | 美国  YouTube@小青科学网_308
-  network: ws
-  password: 016b9b59-0445-4c3b-b39b-958a37fc3d5d
-  port: 2087
-  server: bestcdn1.868863.xyz
-  skip-cert-verify: false
-  sni: 17972229675787.206356.xyz
-  type: trojan
-  udp: true
-  ws-opts:
-    headers:
-      Host: 17972229674613.206356.xyz
-    path: /dmusicmuaawe
-- name: ~6ms | 🇺🇸 US 2002 → tg@nicevpn123
-  server: 104.19.44.91
-  port: 80
-  type: vmess
-  uuid: 1cfaad16-d2ba-4c49-af07-d7b9f11f43d0
-  alterId: 0
-  cipher: auto
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /xn--mes53ddysu0o3gl
-  udp: true
-- name: ~6ms | 🏁RELAY-104.16.219.230-8176
-  server: 104.16.219.230
-  port: 443
-  type: vmess
-  uuid: 824c58b1-65ba-4680-a609-663a000dbb92
-  alterId: 0
-  cipher: auto
-  tls: true
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /wss13889
-- name: ~6ms | 美国 244
-  type: vmess
-  network: ws
-  server: 104.26.12.72
-  port: 443
-  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
-  skip-cert-verify: true
-  tls: true
-  alterId: 0
-  cipher: auto
-  ws-opts:
-    headers:
-      Host: cake.capellare.com
-    path: /linkvws
-- name: ~6ms | 美国 636
-  type: vmess
-  network: ws
-  server: 104.19.32.0
-  port: 443
-  uuid: 93ea486a-bada-42a4-ac38-d088b320fa1e
-  skip-cert-verify: true
-  tls: true
-  alterId: 0
-  cipher: auto
-  ws-opts:
-    headers:
-      Host: xmivideo.cfd
-    path: /linkws
-- name: ~6ms | 🏁RELAY-104.16.8.3-8174
-  server: 104.16.8.3
-  port: 443
-  type: vmess
-  uuid: b3a21def-5fcc-47a8-a6a0-a34e29d5288a
-  alterId: 0
-  cipher: auto
-  tls: true
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /wss51068
-- alpn:
-  - h3
-  client-fingerprint: chrome
-  name: ~6ms | 🇫🇷FR_178|990KB/s|M003-260806
-  network: ws
-  password: bpb-trojan
-  port: 443
-  server: 104.26.5.57
-  skip-cert-verify: false
-  sni: kargar001.pages.dev
-  type: trojan
-  udp: true
-  ws-opts:
-    headers:
-      User-Agent: Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like
-        Gecko) Chrome/51.0.2704.63 Safari/537.36
-    path: /tr
-    early-data-header-name: Sec-WebSocket-Protocol
-    max-early-data: 2560
-- name: ~6ms | 美国  YouTube@小青科学网_138
-  network: ws
-  password: 147ef36b-c61b-4dc4-a141-26c3c02b0263
-  port: 8443
-  server: bestcdn0.868863.xyz
-  skip-cert-verify: false
-  sni: 17971601847691.682637.xyz
-  type: trojan
-  udp: true
-  ws-opts:
-    headers:
-      Host: 17971601847213.682637.xyz
-    path: /ahyrtuyjykl
-- name: ~6ms | IT 17 → tg@nicevpn123
-  server: 188.114.96.65
-  port: 8443
-  type: vmess
-  uuid: 2b6ff9f6-00b6-4bc7-e16f-a7f1f4d43e4c
-  alterId: 0
-  cipher: auto
-  tls: true
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /
-  udp: true
-- name: ~6ms | 美国 633
+      Host: mitivpn---ss--s---mitivpn-33s.global.ssl.fastly.net
+    path: /---@MiTiVPN---@MiTiVPN/---@MiTiVPN---@MiTiVPN/---@MiTiVPN---@MiTiVPN/NLSs---@MiTiVPN---@MiTiVPN/---@MiTiVPN---@MiTiVPN/---@MiTiVPN---@MiTiVPN
+- name: ~17ms | 美国 633
   type: vmess
   network: ws
   server: 172.67.198.187
@@ -2124,61 +395,54 @@ proxies:
     headers:
       Host: xmivideo.cfd
     path: /
-- name: '~6ms | 美国 211 #2'
+- name: ~17ms | 美国 019
   type: vmess
   network: ws
-  server: 104.19.3.16
-  port: 443
-  uuid: 9e6ceeff-2546-3690-ac00-6fcdf31dec94
-  skip-cert-verify: true
-  tls: true
-  alterId: 1
+  server: russia.com
+  port: 8880
+  uuid: 6658a3a6-225a-4d33-a5d2-82cfde565b4e
+  tls: false
+  alterId: 0
   cipher: auto
   ws-opts:
     headers:
-      Host: v2fly.samrt.website
-    path: /chcar
-- name: ~6ms | 🏁RELAY-162.159.36.103-7791
-  server: 162.159.36.103
-  port: 2095
+      Host: ssrsub.v03.ssrsub.com
+    path: /api/v3/download.getFile
+- name: ~17ms | 美国 712
   type: vmess
-  uuid: 417d27fb-cb93-3bd8-9bf7-71cd91319821
+  network: ws
+  server: 104.17.254.241
+  port: 8080
+  uuid: 4bb242a7-68db-4bb8-850a-0c112941f0cb
+  skip-cert-verify: true
+  alterId: 0
+  cipher: auto
+  ws-opts:
+    headers:
+      Host: n1w3napp4.clockdeny.eu
+    path: /13111/Nextlife
+- name: ~17ms | 🏁RELAY-172.64.229.223-7751
+  server: 172.64.229.223
+  port: 8880
+  type: vmess
+  uuid: 4b5e4565-322f-4223-a891-78a84f189726
   alterId: 0
   cipher: auto
   tls: false
   skip-cert-verify: false
   network: ws
   ws-opts:
-    path: /hgcefomn
-- name: ~6ms | 🇺🇸 US 1247 → tg@nicevpn123
-  server: 104.16.39.33
-  port: 2082
-  type: vmess
-  uuid: f1c67059-9b50-4866-bc0c-a7288c1b920a
-  alterId: 0
-  cipher: auto
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /ws?ed=2048
-  udp: true
-- name: '~6ms | 美国 412 #2'
-  type: vmess
-  network: ws
-  server: 172.67.220.64
+    path: /GdtYWlsLmNvbSJ9LCJjb3V
+- name: ~17ms | trojan-2519801
+  password: humanity
   port: 443
-  uuid: f24bba0f-8656-44f8-b21e-a0e3a190c4c5
-  skip-cert-verify: true
-  tls: true
-  alterId: 0
-  cipher: auto
-  ws-opts:
-    headers:
-      Host: www.31000oooowe2.bf
-    path: /df97b21e-3943-4865-af18-b5ea9676b037
-- name: ~6ms | 🇺🇸 US 648 → tg@nicevpn123
-  server: 104.19.45.99
+  server: chat.openai.com
+  skip-cert-verify: false
+  sni: www.calmlunch.com
+  type: trojan
+  udp: true
+- name: ~17ms | 🇺🇸 US 704 → tg@nicevpn123
+  server: 104.19.45.25
   port: 2095
   type: vmess
   uuid: 7a737f41-b792-4260-94ff-3d864da67b80
@@ -2190,172 +454,50 @@ proxies:
   ws-opts:
     path: /
   udp: true
-- name: ~6ms | 🏁RELAY-172.67.191.167-7714
-  server: 172.67.191.167
-  port: 2095
-  type: vmess
-  uuid: 417d27fb-cb93-3bd8-9bf7-71cd91319821
-  alterId: 0
-  cipher: auto
-  tls: false
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /hgcefomn
-- name: ~6ms | BG 7 → tg@nicevpn123
-  server: 147.78.140.68
-  port: 443
-  type: vmess
-  uuid: f584de15-2034-4170-a723-f48c2bae5e0f
-  alterId: 0
-  cipher: auto
-  tls: true
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /afrhms16v.bestxray.buzz/linkws
-    headers:
-      Host: 6ba6-sound-6ba6.siliy37818.workers.dev
-  udp: true
-- name: ~6ms | 美国 095
-  type: trojan
-  network: ws
-  server: blog.webex.com
-  port: 443
-  password: afbcd89a-5a90-4a44-a42a-be08f444aa3f
-  skip-cert-verify: false
-  sni: unnes.ac.id.yxls.eu.cc
-  ws-opts:
-    headers:
-      Host: unnes.ac.id.yxls.eu.cc
-    path: /br-orcl
-- name: ~6ms | 🏁RELAY-104.19.36.160-1579
-  server: 104.19.36.160
-  port: 443
-  type: vmess
-  uuid: ad806487-2d26-4636-98b6-ab85cc8521f7
-  alterId: 64
-  cipher: auto
-  tls: true
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: restless-haze-599b.zjjcool.workers.dev
-- name: ~6ms | 🏁RELAY-154.92.9.81-7835
-  server: 154.92.9.81
-  port: 443
-  type: vmess
-  uuid: dd41b5cb-b72e-4a8c-c75a-3ecc928d6eb3
-  alterId: 0
-  cipher: auto
-  tls: true
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /blue
-- name: ~6ms | 🇺🇸 US 1007 → tg@nicevpn123
-  server: 104.21.69.44
+- name: ~17ms | 🇺🇸 US 1761 → tg@nicevpn123
+  server: 104.17.147.10
   port: 443
   type: trojan
-  password: aa28db40-fc4a-11ee-83c8-1239d0255272
-  sni: us1.test3.net
+  password: 669d0ac7b5b64ebbb1abb75d5d540a5c
+  sni: jobsapplyworld.com
   skip-cert-verify: true
   network: ws
   ws-opts:
-    path: '%252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252Fhowdy'
+    path: 6b777a91
     headers:
-      Host: us1.test3.net
+      Host: jobsapplyworld.com
   udp: true
-- name: ~6ms | 🏁RELAY-154.92.9.29-7849
-  server: 154.92.9.29
-  port: 443
-  type: vmess
-  uuid: dd41b5cb-b72e-4a8c-c75a-3ecc928d6eb3
-  alterId: 0
+- alpn:
+  - ''
+  alterId: '0'
   cipher: auto
-  tls: true
+  name: ~17ms | 🇺🇸US_302|262KB/s|M003-260806
+  network: ws
+  port: 80
+  server: 104.21.0.1
   skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /blue
-- name: ~6ms | 🇺🇸 US 192 → tg@nicevpn123
-  server: 104.19.45.150
-  port: 2095
-  type: vmess
-  uuid: 7a737f41-b792-4260-94ff-3d864da67b80
-  alterId: 0
-  cipher: auto
   tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /
+  type: vmess
   udp: true
-- name: ~6ms | 🏁RELAY-172.64.150.57-4205
-  server: 172.64.150.57
-  port: 2082
-  type: vmess
-  uuid: e3fa5050-67f5-4625-a778-5d9283f4334f
-  alterId: 0
-  cipher: auto
-  tls: false
-  skip-cert-verify: false
-  network: ws
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
   ws-opts:
-    path: /m3
-- name: ~6ms | 🇺🇸 US 1290 → tg@nicevpn123
-  server: 104.19.48.114
-  port: 2082
-  type: vmess
-  uuid: 753443e5-052c-4476-9cfa-3f434ff2f986
-  alterId: 0
-  cipher: auto
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /ws?ed=2048
-  udp: true
-- name: ~6ms | 🏁RELAY-203.23.104.45-7565
-  server: 203.23.104.45
-  port: 443
-  type: vmess
-  uuid: b3a21def-5fcc-47a8-a6a0-a34e29d5288a
-  alterId: 0
-  cipher: auto
-  tls: true
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /wss51068
-- name: ~6ms | 🇺🇸 US 544 → tg@nicevpn123
-  server: 104.16.42.222
-  port: 2082
-  type: vmess
-  uuid: f7fe7b40-5eb2-450b-bee7-86e2ff2c97be
-  alterId: 0
-  cipher: auto
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /ws?ed=2048
-  udp: true
-- name: ~6ms | 🏁RELAY-154.92.9.171-7864
-  server: 154.92.9.171
+    headers:
+      Host: vmess.lbw666.dpdns.org
+    path: /ws
+  xudp: true
+- name: ~17ms | 🏁RELAY-104.31.16.37-8039
+  server: 104.31.16.37
   port: 80
   type: vmess
-  uuid: dd41b5cb-b72e-4a8c-c75a-3ecc928d6eb3
+  uuid: 8abe9496-5e24-4e49-b566-dcf86116017d
   alterId: 0
   cipher: auto
   tls: false
   skip-cert-verify: false
   network: ws
   ws-opts:
-    path: /blue
-- name: ~6ms | 美国 698
+    path: /i99LgvSaslbsPLLQQ7j6Z
+- name: ~17ms | 美国 698
   type: vmess
   network: ws
   server: japan.com
@@ -2368,20 +510,830 @@ proxies:
     headers:
       Host: ip1.1789034.xyz
     path: github.com/Alvin9999
-- name: ~6ms | 美国 737
+- name: ~17ms | 🇺🇸 US 1005 → tg@nicevpn123
+  server: 104.16.39.69
+  port: 2082
+  type: vmess
+  uuid: f1c67059-9b50-4866-bc0c-a7288c1b920a
+  alterId: 0
+  cipher: auto
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /ws?ed=2048
+  udp: true
+- name: ~17ms | 丹麦 004
   type: vmess
   network: ws
-  server: 104.19.46.17
-  port: 2086
-  uuid: e9e3cc13-db48-4cc1-8c24-7626439a5339
+  server: 195.85.59.50
+  port: 443
+  uuid: 441da342-ce90-441e-bff9-d2ceb55e68ca
+  skip-cert-verify: true
+  tls: true
+  alterId: 0
+  cipher: auto
+  ws-opts:
+    headers:
+      Host: 8wccc4a94-term-4a94.ketowil344.workers.dev
+    path: /ivideos.sbs/linkws
+- name: '~17ms | 美国 148 #2'
+  type: vmess
+  network: ws
+  server: 172.67.72.154
+  port: 80
+  uuid: f533e37c-9da5-4955-a218-a7886e5719b6
+  skip-cert-verify: true
+  tls: true
+  alterId: 0
+  cipher: auto
+  ws-opts:
+    headers:
+      Host: nl88.tradex2080.com
+    path: /NkXnI0l6LGkotMyATWmx5f6MblN
+- name: ~17ms | 🏁RELAY-104.31.16.32-8047
+  server: 104.31.16.32
+  port: 80
+  type: vmess
+  uuid: 8abe9496-5e24-4e49-b566-dcf86116017d
+  alterId: 0
+  cipher: auto
+  tls: false
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /i99LgvSaslbsPLLQQ7j6Z
+- name: ~17ms | 🇺🇸 US 2025 → tg@nicevpn123
+  server: 104.19.44.40
+  port: 80
+  type: vmess
+  uuid: 1cfaad16-d2ba-4c49-af07-d7b9f11f43d0
+  alterId: 0
+  cipher: auto
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /xn--mes53ddysu0o3gl
+  udp: true
+- name: ~17ms | 🇺🇸 US 2002 → tg@nicevpn123
+  server: 104.19.44.91
+  port: 80
+  type: vmess
+  uuid: 1cfaad16-d2ba-4c49-af07-d7b9f11f43d0
+  alterId: 0
+  cipher: auto
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /xn--mes53ddysu0o3gl
+  udp: true
+- alterId: 0
+  cipher: auto
+  name: ~17ms | 🇯🇵日本JP027 1.44MB/s纯净 TG@jcnode
+  network: ws
+  port: 443
+  server: JP032008.ssgreen.org
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 3bae7625-c407-42ac-9d5d-52bb825c7ad1
+  ws-opts:
+    path: /wes
+- alterId: 0
+  cipher: auto
+  name: ~17ms | 02.24|freesub|伯利兹|Belize01
+  network: ws
+  port: 443
+  server: 203.30.190.190
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 40d496a6-ceeb-4096-baeb-4cc52b205621
+  ws-opts:
+    headers:
+      Host: lg1.trump2023.us
+    path: /
+- name: '~17ms | 美国 362 #2'
+  type: vmess
+  network: ws
+  server: 172.67.196.110
+  port: 443
+  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
+  skip-cert-verify: true
+  tls: true
+  alterId: 0
+  cipher: auto
+  ws-opts:
+    headers:
+      Host: kellie.makeup
+    path: /linkvws
+- name: ~17ms | 未知_🏳️_youtube@资源分享师_ZZ_161
+  password: humanity
+  port: 443
+  server: 104.16.174.71
+  skip-cert-verify: true
+  sni: www.ignitelimit.com
+  type: trojan
+  udp: true
+  ws-opts:
+    path: /assignment
+- name: ~17ms | 🏁RELAY-104.24.208.25-8099
+  server: 104.24.208.25
+  port: 2053
+  type: vmess
+  uuid: 72f76c36-3e3c-45b3-a61f-d8f017345958
+  alterId: 0
+  cipher: auto
+  tls: true
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /?ed=2048
+- name: ~17ms | 🏁RELAY-104.31.16.26-8069
+  server: 104.31.16.26
+  port: 80
+  type: vmess
+  uuid: 8abe9496-5e24-4e49-b566-dcf86116017d
+  alterId: 0
+  cipher: auto
+  tls: false
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /i99LgvSaslbsPLLQQ7j6Z
+- name: ~17ms | 🇺🇸 US 1969 → tg@nicevpn123
+  server: 104.19.44.232
+  port: 80
+  type: vmess
+  uuid: 1cfaad16-d2ba-4c49-af07-d7b9f11f43d0
+  alterId: 0
+  cipher: auto
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /xn--mes53ddysu0o3gl
+  udp: true
+- name: ~17ms | 🇺🇸 US 154 → tg@nicevpn123
+  server: 104.19.49.9
+  port: 443
+  type: vmess
+  uuid: 5840ab2d-ab59-4eb0-9dea-122d0fbbd2d9
+  alterId: 0
+  cipher: auto
+  tls: true
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+  udp: true
+- name: ~17ms | 🏁RELAY-172.67.216.80-7696
+  server: 172.67.216.80
+  port: 8080
+  type: vmess
+  uuid: 0ea60ebb-632d-4226-893a-cccc2053dbf5
+  alterId: 0
+  cipher: auto
+  tls: false
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /
+- name: ~17ms | 🏁RELAY-162.159.241.242-7808
+  server: 162.159.241.242
+  port: 2095
+  type: vmess
+  uuid: 417d27fb-cb93-3bd8-9bf7-71cd91319821
+  alterId: 0
+  cipher: auto
+  tls: false
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /hgcefomn
+- name: ~17ms | 🇺🇸 US 1503 → tg@nicevpn123
+  server: 104.21.225.157
+  port: 80
+  type: vmess
+  uuid: 7022982f-da4c-48c9-c660-b2315abdcf7e
+  alterId: 0
+  cipher: auto
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+  udp: true
+- name: ~17ms | 未知_🏳️_youtube@资源分享师_ZZ_120
+  password: humanity
+  port: 443
+  server: 104.18.152.73
+  skip-cert-verify: true
+  sni: www.ignitelimit.com
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      Host: www.ignitelimit.com
+    path: /assignment
+- name: ~17ms | 美国 220
+  type: trojan
+  network: ws
+  server: 104.16.174.22
+  port: 443
+  password: humanity
+  skip-cert-verify: false
+  sni: www.ignitelimit.com
+  ws-opts:
+    headers:
+      Host: www.ignitelimit.com
+    path: /assignment
+- alpn:
+  - ''
+  alterId: '0'
+  cipher: auto
+  name: ~17ms | 🇺🇸US_298|88KB/s|M003-260806
+  network: ws
+  port: 80
+  server: 104.18.37.116
+  skip-cert-verify: false
+  tls: false
+  type: vmess
+  udp: true
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+  ws-opts:
+    headers:
+      Host: vmess.lbw666.dpdns.org
+    path: /ws
+  xudp: true
+- name: ~17ms | trojan-250743440
+  password: MiTiVPN
+  port: 443
+  server: 188.114.97.6
+  skip-cert-verify: true
+  sni: dde1-mitivpn--mitivpn--mitivpn---mitivpn--mitivpn--mitivpn.s88r.ir
+  type: trojan
+  udp: true
+- name: ~17ms | 🏁RELAY-104.31.16.210-8073
+  server: 104.31.16.210
+  port: 2053
+  type: vmess
+  uuid: 72f76c36-3e3c-45b3-a61f-d8f017345958
+  alterId: 0
+  cipher: auto
+  tls: true
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /?ed=2048
+- name: ~17ms | 🏁RELAY-104.24.225.78-8098
+  server: 104.24.225.78
+  port: 443
+  type: vmess
+  uuid: 824c58b1-65ba-4680-a609-663a000dbb92
+  alterId: 0
+  cipher: auto
+  tls: true
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /wss13889
+- name: ~17ms | 🏁RELAY-104.31.16.213-8072
+  server: 104.31.16.213
+  port: 443
+  type: vmess
+  uuid: F591CE71-33F8-4B12-824A-0167FA839ED9
+  alterId: 0
+  cipher: auto
+  tls: true
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /speedtest
+- name: ~17ms | 🇺🇸 US 1780 → tg@nicevpn123
+  server: 104.19.49.171
+  port: 443
+  type: vmess
+  uuid: 5840ab2d-ab59-4eb0-9dea-122d0fbbd2d9
+  alterId: 0
+  cipher: auto
+  tls: true
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+  udp: true
+- name: ~17ms | 🏁RELAY-104.31.16.35-8042
+  server: 104.31.16.35
+  port: 443
+  type: vmess
+  uuid: 824c58b1-65ba-4680-a609-663a000dbb92
+  alterId: 0
+  cipher: auto
+  tls: true
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /wss13889
+- name: ~17ms | 🏁RELAY-23.227.38.33-0596
+  server: shopify.com
+  port: 80
+  type: vmess
+  uuid: 4397d066-f753-4300-e7ed-44797ddfcd24
+  alterId: 0
+  cipher: auto
+  tls: false
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /aries
+    headers:
+      Host: linode.cloudflare.quest
+- name: ~17ms | 🇺🇸US-75.2.65.169-7117
+  server: nestle.ir
+  port: 443
+  type: vmess
+  uuid: b3a21def-5fcc-47a8-a6a0-a34e29d5288a
+  alterId: 0
+  cipher: auto
+  tls: true
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /wss51068
+    headers:
+      Host: nestle.ir
+- name: ~17ms | 荷兰 023
+  type: vmess
+  network: ws
+  server: 45.149.12.75
+  port: 443
+  uuid: 05641cf5-58d2-4ba4-a9f1-b3cda0b1fb1d
+  skip-cert-verify: true
+  tls: true
+  alterId: 0
+  cipher: auto
+  ws-opts:
+    headers:
+      Host: obdii.cfd
+    path: /
+- name: ~17ms | 🇺🇸 US 1949 → tg@nicevpn123
+  server: 104.19.44.220
+  port: 80
+  type: vmess
+  uuid: 1cfaad16-d2ba-4c49-af07-d7b9f11f43d0
+  alterId: 0
+  cipher: auto
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /xn--mes53ddysu0o3gl
+  udp: true
+- name: ~17ms | 🏁RELAY-23.227.38.38-1545
+  server: 23.227.38.38
+  port: 443
+  type: vmess
+  uuid: c5a2d7b8-bf84-4f97-8577-b9b87f2baaf7
+  alterId: 0
+  cipher: auto
+  tls: true
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /AUIKN8AU
+    headers:
+      Host: oplg1.cfcdn2.xyz
+- name: ~17ms | 巴西 008
+  type: vmess
+  network: ws
+  server: 188.114.97.1
+  port: 443
+  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
+  skip-cert-verify: true
+  tls: true
+  alterId: 1
+  cipher: auto
+  ws-opts:
+    headers:
+      Host: odelia.autos
+    path: linkvws
+- name: ~17ms | 🇺🇸 US 432 → tg@nicevpn123
+  server: 104.19.171.36
+  port: 443
+  type: trojan
+  password: 669d0ac7b5b64ebbb1abb75d5d540a5c
+  sni: jobscareertoday.com
+  skip-cert-verify: true
+  udp: true
+- name: ~17ms | 🇺🇸 US 337 → tg@nicevpn123
+  server: 104.16.42.29
+  port: 2082
+  type: vmess
+  uuid: f7fe7b40-5eb2-450b-bee7-86e2ff2c97be
+  alterId: 0
+  cipher: auto
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /ws?ed=2048
+  udp: true
+- name: ~17ms | 美国 662
+  type: vmess
+  network: ws
+  server: 172.67.138.140
+  port: 443
+  uuid: 441da342-ce90-441e-bff9-d2ceb55e68ca
+  skip-cert-verify: true
+  tls: true
+  alterId: 0
+  cipher: auto
+  ws-opts:
+    headers:
+      Host: ivideos.sbs
+    path: /linkws
+- name: ~17ms | 🇺🇸 US 1706 → tg@nicevpn123
+  server: 104.21.238.200
+  port: 80
+  type: vmess
+  uuid: c6b76370-e614-11ee-b531-205c6d5f5d78
+  alterId: 0
+  cipher: auto
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /?ed=2048
+  udp: true
+- name: ~17ms | 🏁RELAY-23.227.38.22-1448
+  server: 23.227.38.22
+  port: 443
+  type: vmess
+  uuid: c5a2d7b8-bf84-4f97-8577-b9b87f2baaf7
+  alterId: 0
+  cipher: auto
+  tls: true
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /AUIKN8AU
+    headers:
+      Host: oplg1.cfcdn2.xyz
+- client-fingerprint: chrome
+  name: ~17ms | 🇫🇷法国FR006 1.13MB/s中性 TG@jcnode
+  network: ws
+  password: humanity
+  port: 443
+  server: 216.24.57.1
+  servername: www.ignitelimit.com
+  skip-cert-verify: false
+  sni: www.ignitelimit.com
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      User-Agent: Mozilla/5.0 (Windows NT 6.3; Win64; x64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/62.0.3202.94 Safari/537.36
+    path: /assignment
+- name: ~17ms | 🏁RELAY-172.67.215.250-4665
+  server: jp2.sanfen001.pics
+  port: 443
+  type: trojan
+  password: 8800c518-e68a-4441-a45c-cd67855784c8
+  sni: jp1.sanfen001.pics
+  skip-cert-verify: false
+- name: ~17ms | 美国 668
+  type: vmess
+  network: ws
+  server: 172.67.190.208
+  port: 80
+  uuid: 4bf074f4-7e9c-4e4b-a10d-156e26199729
   skip-cert-verify: true
   alterId: 0
   cipher: auto
   ws-opts:
     headers:
-      Host: ip13.freegradely.xyz
-    path: github.com/Alvin9999
-- name: ~6ms | 🇺🇸 US 925 → tg@nicevpn123
+      Host: us03s.5d8ecf82.cfd
+    path: /
+- name: ~17ms | 🇺🇸 US 745 → tg@nicevpn123
+  server: 104.19.45.232
+  port: 2082
+  type: vmess
+  uuid: f1c67059-9b50-4866-bc0c-a7288c1b920a
+  alterId: 0
+  cipher: auto
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /ws?ed=2048
+  udp: true
+- name: ~17ms | 🇺🇸 US 192 → tg@nicevpn123
+  server: 104.19.45.150
+  port: 2095
+  type: vmess
+  uuid: 7a737f41-b792-4260-94ff-3d864da67b80
+  alterId: 0
+  cipher: auto
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+  udp: true
+- name: ~17ms | 🇺🇸US²_6|3.8MB/s|GPT⁺|X
+  network: ws
+  password: 42714fa2-595c-4993-8b9b-83081e51c076
+  port: 2087
+  server: bestcdn1.868863.xyz
+  skip-cert-verify: true
+  sni: 17708924955539.206356.xyz
+  tls: true
+  type: trojan
+  ws-opts:
+    headers:
+      Host: 17708924952129.206356.xyz
+    path: '%2Fdmusicmuaawe'
+- name: ~17ms | 🏁RELAY-162.159.242.143-7807
+  server: 162.159.242.143
+  port: 2095
+  type: vmess
+  uuid: 417d27fb-cb93-3bd8-9bf7-71cd91319821
+  alterId: 0
+  cipher: auto
+  tls: false
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /hgcefomn
+- name: ~17ms | 🏁RELAY-141.193.213.21-1688
+  server: news.microsoft.com
+  port: 443
+  type: vmess
+  uuid: 0764a598-82c4-4b41-ba10-551a625beed5
+  alterId: 0
+  cipher: auto
+  tls: true
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: news.microsoft.com
+- name: ~17ms | 🏁RELAY-203.30.189.191-0087
+  server: 203.30.189.191
+  port: 443
+  type: vmess
+  uuid: 17b2a313-37a0-4945-a8e4-e63375506b4a
+  alterId: 0
+  cipher: auto
+  tls: true
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /A2DJOPFT
+    headers:
+      Host: lg10.cfcdn1.xyz
+- name: ~17ms | 🇺🇸 US 1729 → tg@nicevpn123
+  server: 104.16.39.224
+  port: 2082
+  type: vmess
+  uuid: f1c67059-9b50-4866-bc0c-a7288c1b920a
+  alterId: 0
+  cipher: auto
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /ws?ed=2048
+  udp: true
+- name: ~17ms | 🇺🇸 US 1817 → tg@nicevpn123
+  server: 104.19.45.98
+  port: 2095
+  type: vmess
+  uuid: 7a737f41-b792-4260-94ff-3d864da67b80
+  alterId: 0
+  cipher: auto
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+  udp: true
+- name: ~17ms | 未知_🏳️_youtube@资源分享师_ZZ_126
+  password: humanity
+  port: 443
+  server: 104.18.152.108
+  skip-cert-verify: true
+  sni: www.ignitelimit.com
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      Host: www.ignitelimit.com
+    path: /assignment
+- alterId: 0
+  cipher: auto
+  h2-opts: {}
+  http-opts: {}
+  name: ~17ms | 🇺🇸US²_5|4.8MB/s|GPT|YT|X|[原生|机房]
+  network: ws
+  port: 443
+  server: cg1c14.waimaojd.com
+  servername: cg1c14.waimaojd.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 6fc84fd2-0442-405f-baa7-6daf66b81a10
+  ws-opts:
+    headers:
+      Host: cg1c14.waimaojd.com
+    path: /api/v1/graphql
+- name: ~17ms | 🇺🇸 US 677 → tg@nicevpn123
+  server: 104.16.43.54
+  port: 2082
+  type: vmess
+  uuid: 753443e5-052c-4476-9cfa-3f434ff2f986
+  alterId: 0
+  cipher: auto
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /ws?ed=2048
+  udp: true
+- name: ~17ms | 🏁RELAY-104.24.206.115-8101
+  server: 104.24.206.115
+  port: 2082
+  type: vmess
+  uuid: 0afb8b2c-149a-49a8-e90f-d77884ac922f
+  alterId: 0
+  cipher: auto
+  tls: false
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /blue
+- name: ~17ms | 🏁RELAY-154.92.9.177-7861
+  server: 154.92.9.177
+  port: 80
+  type: vmess
+  uuid: dd41b5cb-b72e-4a8c-c75a-3ecc928d6eb3
+  alterId: 0
+  cipher: auto
+  tls: false
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /blue
+- name: ~17ms | 🏁RELAY-104.19.208.207-8146
+  server: 104.19.208.207
+  port: 443
+  type: vmess
+  uuid: 64480f4c-61c2-4d88-89c3-fc0045229bfc
+  alterId: 0
+  cipher: auto
+  tls: true
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /kplxvws
+- name: ~17ms | 🇺🇸 US 2032 → tg@nicevpn123
+  server: 104.19.44.186
+  port: 80
+  type: vmess
+  uuid: 1cfaad16-d2ba-4c49-af07-d7b9f11f43d0
+  alterId: 0
+  cipher: auto
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /xn--mes53ddysu0o3gl
+  udp: true
+- name: ~17ms | 美国 400
+  type: vmess
+  network: ws
+  server: 172.67.142.191
+  port: 443
+  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
+  skip-cert-verify: true
+  tls: true
+  alterId: 0
+  cipher: auto
+  ws-opts:
+    headers:
+      Host: edeen.makeup
+    path: linkvws
+- name: ~17ms | 🇺🇸 US 580 → tg@nicevpn123
+  server: 104.19.45.43
+  port: 2095
+  type: vmess
+  uuid: 7a737f41-b792-4260-94ff-3d864da67b80
+  alterId: 0
+  cipher: auto
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+  udp: true
+- name: ~17ms | trojan-250743441
+  password: MiTiVPN
+  port: 443
+  server: 199.232.78.140
+  skip-cert-verify: true
+  sni: ssl.fastly.com
+  type: trojan
+  udp: true
+- name: ~17ms | 🏁RELAY-154.92.9.51-7847
+  server: 154.92.9.51
+  port: 80
+  type: vmess
+  uuid: dd41b5cb-b72e-4a8c-c75a-3ecc928d6eb3
+  alterId: 0
+  cipher: auto
+  tls: false
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /blue
+- name: ~17ms | 🏁RELAY-23.227.38.21-1504
+  server: 23.227.38.21
+  port: 443
+  type: vmess
+  uuid: c5a2d7b8-bf84-4f97-8577-b9b87f2baaf7
+  alterId: 0
+  cipher: auto
+  tls: true
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /AUIKN8AU
+    headers:
+      Host: oplg1.cfcdn2.xyz
+- name: ~17ms | 🇺🇸 US 756 → tg@nicevpn123
+  server: 104.19.45.156
+  port: 2095
+  type: vmess
+  uuid: 7a737f41-b792-4260-94ff-3d864da67b80
+  alterId: 0
+  cipher: auto
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+  udp: true
+- alterId: 0
+  cipher: auto
+  country: 🇺🇸US
+  h2-opts: {}
+  http-opts: {}
+  name: ~17ms | 🇺🇸US²_3|1.5MB/s|X
+  network: ws
+  port: 2083
+  server: 172.64.155.209
+  servername: hgtrojan.zabc.net
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: e6395c20-4571-4b34-d6b1-55a5d36e49ea
+  ws-opts:
+    headers:
+      HOST: hgtrojan.zabc.net
+    path: /e6395c20
+- name: ~17ms | 🇺🇸 US 1359 → tg@nicevpn123
+  server: 104.16.43.255
+  port: 2082
+  type: vmess
+  uuid: 753443e5-052c-4476-9cfa-3f434ff2f986
+  alterId: 0
+  cipher: auto
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /ws?ed=2048
+  udp: true
+- name: ~17ms | 🇺🇸 US 788 → tg@nicevpn123
+  server: 104.21.225.92
+  port: 80
+  type: vmess
+  uuid: 7022982f-da4c-48c9-c660-b2315abdcf7e
+  alterId: 0
+  cipher: auto
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+  udp: true
+- name: ~17ms | 🇺🇸 US 925 → tg@nicevpn123
   server: 104.19.48.27
   port: 2082
   type: vmess
@@ -2394,45 +1346,8 @@ proxies:
   ws-opts:
     path: /ws?ed=2048
   udp: true
-- name: ~6ms | 美国 139
-  type: trojan
-  network: ws
-  server: 104.18.152.244
-  port: 443
-  password: humanity
-  skip-cert-verify: false
-  sni: www.ignitelimit.com
-  ws-opts:
-    headers:
-      Host: www.ignitelimit.com
-    path: /assignment
-- name: ~6ms | 未知_🏳️_youtube@资源分享师_ZZ_204
-  password: humanity
-  port: 443
-  server: 104.18.22.63
-  skip-cert-verify: true
-  sni: www.ignitelimit.com
-  type: trojan
-  udp: true
-  ws-opts:
-    headers:
-      Host: www.ignitelimit.com
-    path: /assignment
-- name: ~6ms | 🇺🇸 US 326 → tg@nicevpn123
-  server: 104.16.214.251
-  port: 80
-  type: vmess
-  uuid: bdc7d7c5-be05-3db8-93e9-4d4157bfaa17
-  alterId: 0
-  cipher: auto
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /dabai.in25121416
-  udp: true
-- name: ~6ms | 🇺🇸 US 16 → tg@nicevpn123
-  server: 104.19.45.24
+- name: ~17ms | 🇺🇸 US 1743 → tg@nicevpn123
+  server: 104.21.23.231
   port: 2095
   type: vmess
   uuid: 7a737f41-b792-4260-94ff-3d864da67b80
@@ -2444,57 +1359,516 @@ proxies:
   ws-opts:
     path: /
   udp: true
-- name: ~6ms | 🏁RELAY-154.92.9.197-7858
-  server: 154.92.9.197
+- name: ~17ms | 🏁RELAY-104.19.110.34-1619
+  server: 104.19.110.34
+  port: 443
+  type: vmess
+  uuid: 4cdb016f-f14e-30b3-97d6-453c741a5c80
+  alterId: 1
+  cipher: auto
+  tls: true
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /y475
+    headers:
+      Host: free.frli.xyz
+- name: ~17ms | 🇺🇸 US 1938 → tg@nicevpn123
+  server: 104.19.44.245
   port: 80
   type: vmess
-  uuid: dd41b5cb-b72e-4a8c-c75a-3ecc928d6eb3
+  uuid: 1cfaad16-d2ba-4c49-af07-d7b9f11f43d0
   alterId: 0
   cipher: auto
   tls: false
-  skip-cert-verify: false
+  skip-cert-verify: true
   network: ws
   ws-opts:
-    path: /blue
-- name: ~6ms | 🏁RELAY-104.25.107.206-8095
-  server: 104.25.107.206
-  port: 2082
+    path: /xn--mes53ddysu0o3gl
+  udp: true
+- name: ~17ms | 🏁RELAY-104.31.16.196-8077
+  server: 104.31.16.196
+  port: 443
   type: vmess
-  uuid: 0afb8b2c-149a-49a8-e90f-d77884ac922f
-  alterId: 0
-  cipher: auto
-  tls: false
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /blue
-- name: ~6ms | 🏁RELAY-104.31.16.3-8051
-  server: 104.31.16.3
-  port: 2087
-  type: vmess
-  uuid: 98bd45bd-ad4a-4480-87b2-84f81c09aaa8
+  uuid: 824c58b1-65ba-4680-a609-663a000dbb92
   alterId: 0
   cipher: auto
   tls: true
   skip-cert-verify: false
-  network: grpc
-  servername: ''
-  grpc-opts:
-    grpc-service-name: /
-- type: vmess
-  name: ~6ms | KZ哈萨克斯坦(https://awkj.cf/ky注册体验流媒体机场)youtube阿伟科技
+  network: ws
+  ws-opts:
+    path: /wss13889
+- name: ~17ms | trojan-16166
+  password: humanity
+  port: 443
+  server: 185.18.250.252
+  skip-cert-verify: true
+  sni: www.calmlunch.com
+  type: trojan
+  udp: true
+- name: ~17ms | 🏁RELAY-104.18.7.138-1596
+  server: 104.18.7.138
+  port: 443
+  type: vmess
+  uuid: 3b5e258e-8c5e-45d3-b7d2-02c8f5fc0bb2
+  alterId: 64
+  cipher: auto
+  tls: true
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: cdnde.irteyz.today
+- name: ~17ms | 🇺🇸 US 845 → tg@nicevpn123
+  server: 104.16.42.68
+  port: 2082
+  type: vmess
+  uuid: f7fe7b40-5eb2-450b-bee7-86e2ff2c97be
+  alterId: 0
+  cipher: auto
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /ws?ed=2048
+  udp: true
+- name: ~17ms | 🏁RELAY-172.64.88.109-7747
+  server: 172.64.88.109
+  port: 2095
+  type: vmess
+  uuid: 417d27fb-cb93-3bd8-9bf7-71cd91319821
+  alterId: 0
+  cipher: auto
+  tls: false
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /hgcefomn
+- name: ~17ms | 🏁RELAY-104.21.79.246-8115
+  server: 104.21.79.246
+  port: 443
+  type: trojan
+  password: e35026da-e985-49ca-b43b-276062a535a6
+  sni: notdirect.howhealthyistoomajreally.homes
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /ilb9fuWfuqWDjlQrGCkIH66kMFPa
+    headers:
+      Host: notdirect.howhealthyistoomajreally.homes
+- name: ~17ms | 🏁RELAY-172.64.153.155-1356
+  server: 172.64.153.155
+  port: 443
+  type: vmess
+  uuid: 5f64fa65-7b14-49c5-954d-aa15c6bfcacd
+  alterId: 0
+  cipher: auto
+  tls: true
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /dongtaiwang.com
+- name: ~17ms | 🇺🇸 US 1628 → tg@nicevpn123
+  server: 104.19.45.33
+  port: 2095
+  type: vmess
+  uuid: 7a737f41-b792-4260-94ff-3d864da67b80
+  alterId: 0
+  cipher: auto
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+  udp: true
+- name: ~17ms | 俄罗斯 016
+  type: vmess
+  network: ws
+  server: 194.76.18.197
+  port: 443
+  uuid: 05641cf5-58d2-4ba4-a9f1-b3cda0b1fb1d
+  skip-cert-verify: true
+  tls: true
+  alterId: 0
+  cipher: auto
+  ws-opts:
+    headers:
+      Host: e130917c-1b58-4136-b2d9-76dc920e0add.add97ee8-0f14-48a3-b2cd-979c56742e64.loseyourip.com
+    path: /
+- name: ~17ms | 美国 611
+  type: vmess
+  network: ws
+  server: cf.scpnb.top
+  port: 443
+  uuid: 7c84ae69-f0b3-47dc-83c5-e7b5f00f5bed
+  skip-cert-verify: true
+  tls: true
+  alterId: 0
+  cipher: auto
+  ws-opts:
+    headers:
+      Host: cf.scpnb.top
+    path: /7c84ae69-f0b3-47dc-83c5-e7b5f00f5bed-vm
+- name: ~17ms | 🏁RELAY-172.64.90.210-7746
+  server: 172.64.90.210
+  port: 2095
+  type: vmess
+  uuid: 417d27fb-cb93-3bd8-9bf7-71cd91319821
+  alterId: 0
+  cipher: auto
+  tls: false
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /hgcefomn
+- name: ~17ms | 🇺🇸 US 1605 → tg@nicevpn123
+  server: 104.19.45.243
+  port: 2095
+  type: vmess
+  uuid: 7a737f41-b792-4260-94ff-3d864da67b80
+  alterId: 0
+  cipher: auto
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+  udp: true
+- name: ~17ms | 美国 235
+  type: vmess
+  network: ws
+  server: 172.67.75.172
+  port: 80
+  uuid: 0c5e59d4-2ab3-4dc7-8b56-4ee355551162
+  skip-cert-verify: true
+  alterId: 0
+  cipher: auto
+  ws-opts:
+    headers:
+      Host: 173578851232252025041119231677671.s15.chibaba.filegear-sg.me
+    path: /
+- name: ~17ms | 美国 695
+  type: vmess
+  network: ws
+  server: 23.227.38.6
+  port: 2086
+  uuid: 29eebb60-b27b-4a9d-bba5-947763d9205e
+  skip-cert-verify: true
+  alterId: 0
+  cipher: auto
+  ws-opts:
+    headers:
+      Host: ip006.dtku47.xyz
+    path: github.com/Alvin9999
+- name: ~17ms | 🏁RELAY-185.162.228.229-1430
+  server: 185.162.228.229
+  port: 443
+  type: vmess
+  uuid: c5a2d7b8-bf84-4f97-8577-b9b87f2baaf7
+  alterId: 0
+  cipher: auto
+  tls: true
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /AUIKN8AU
+    headers:
+      Host: oplg1.cfcdn2.xyz
+- alterId: 0
+  cipher: auto
+  name: ~17ms | 🇺🇸美国US063 1.75MB/s中性 TG@jcnode
+  network: ws
+  port: 443
+  server: US032016.ssgreen.org
+  tls: true
+  type: vmess
+  udp: true
+  uuid: fce20537-26d7-441d-91b2-c4094d1901a4
+  ws-opts:
+    path: /wes
+- name: ~17ms | 🏁RELAY-188.114.99.10-1508
+  server: 188.114.99.10
+  port: 443
+  type: vmess
+  uuid: 56a2188b-2ab7-402c-b9b8-34847fdf0958
+  alterId: 0
+  cipher: auto
+  tls: true
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /5QNROSRV
+    headers:
+      Host: oplg1.zhujicn2.com
+- name: ~17ms | 🇺🇸 US 1003 → tg@nicevpn123
+  server: 104.19.42.110
+  port: 2082
+  type: vmess
+  uuid: 37d8c992-6170-40e9-89dd-e9a2647223f8
+  alterId: 0
+  cipher: auto
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /ws?ed=2048
+  udp: true
+- name: ~17ms | 美国 967
+  type: vmess
+  network: ws
+  server: yg1.ygkkk.dpdns.org
+  port: 80
+  uuid: f8975871-a7a0-4906-8835-a23c1258ca1e
+  skip-cert-verify: true
+  alterId: 0
+  cipher: auto
+  ws-opts:
+    headers:
+      Host: google.whatsapp.snapp.torob.basalam.zula.uplaod-music.ir.
+    path: /
+- name: ~17ms | 🇺🇸 US 1916 → tg@nicevpn123
+  server: 104.19.44.37
+  port: 80
+  type: vmess
+  uuid: 1cfaad16-d2ba-4c49-af07-d7b9f11f43d0
+  alterId: 0
+  cipher: auto
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /xn--mes53ddysu0o3gl
+  udp: true
+- name: ~17ms | trojan-250743436
+  password: MiTiVPN
+  port: 443
+  server: 104.16.98.215
+  skip-cert-verify: true
+  sni: nl1-mitivpn--mitivpn--mitivpn---mitivpn--mitivpn--mitivpn.s88r.ir
+  type: trojan
+  udp: true
+- name: ~17ms | 美国 743
+  type: vmess
+  network: ws
+  server: 104.19.47.27
+  port: 2086
+  uuid: e9e3cc13-db48-4cc1-8c24-7626439a5339
+  skip-cert-verify: true
+  alterId: 0
+  cipher: auto
+  ws-opts:
+    headers:
+      Host: ip1.1457230.xyz
+    path: github.com/Alvin9999
+- name: ~17ms | 🇺🇸 US 358 → tg@nicevpn123
+  server: 104.21.225.59
+  port: 80
+  type: vmess
+  uuid: 7022982f-da4c-48c9-c660-b2315abdcf7e
+  alterId: 0
+  cipher: auto
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+  udp: true
+- name: ~17ms | 美国 016
+  type: vmess
+  network: ws
+  server: 162.159.130.208
+  port: 8080
+  uuid: 55021a7c-bd6c-418e-be95-ceac8ba27b45
+  tls: false
+  alterId: 0
+  cipher: auto
+  ws-opts:
+    headers:
+      Host: widescreen-instruction-breakdown-postage.trycloudflare.com
+    path: 55021a7c-bd6c-418e-be95-ceac8ba27b45-vm
+- name: ~17ms | 🏁RELAY-172.66.154.167-1739
+  server: RACKNERD.COM
+  port: 2086
+  type: vmess
+  uuid: c2a55def-e91e-4132-c504-0f276c4c3a1e
+  alterId: 0
+  cipher: auto
+  tls: false
+  skip-cert-verify: false
+  network: ws
   ws-opts:
     path: /aries
     headers:
-      host: kz.cloudflare.quest
-  server: CLOUDFLARE.QUEST
-  port: '2082'
-  uuid: 8acf0ceb-510a-4f05-8175-f77c464d90ae
-  alterId: '0'
+      Host: RACKNERD.COM
+- name: ~17ms | trojan-222616506
+  password: MITIVPN
+  port: 443
+  server: 104.18.42.68
+  skip-cert-verify: true
+  sni: ussa1-mitivpn--mitivpn--mitivpn---mitivpn--mitivpn--mitivpn.kingnetwork.ir
+  type: trojan
+  udp: true
+- name: ~17ms | 🇺🇸 US 1153 → tg@nicevpn123
+  server: 104.19.43.67
+  port: 80
+  type: vmess
+  uuid: 5d815dc6-a795-44ff-aeb6-7ee16a7a1c57
+  alterId: 0
   cipher: auto
+  tls: false
+  skip-cert-verify: true
   network: ws
-- name: ~6ms | 🏁RELAY-104.27.115.85-8086
-  server: 104.27.115.85
+  ws-opts:
+    path: /needay?ed=2048
+  udp: true
+- name: '~17ms | 美国 389 #2'
+  type: vmess
+  network: ws
+  server: 173.245.58.5
+  port: 443
+  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
+  skip-cert-verify: true
+  tls: true
+  alterId: 0
+  cipher: auto
+  ws-opts:
+    headers:
+      Host: cy-dew-1c7uwh.cojatoc291.workers.dev
+    path: /kellie.makeup/linkvws
+- name: ~17ms | trojan-232939919
+  password: MiTiVPN
+  port: 443
+  server: 172.66.40.99
+  skip-cert-verify: false
+  sni: flll-mitivpn--mitivpn--mitivpn---mitivpn--mitivpn--mitivpn.kingnetwork.ir
+  type: trojan
+  udp: true
+- name: ~17ms | 🏁RELAY-141.101.114.133-1402
+  server: 141.101.114.133
+  port: 443
+  type: vmess
+  uuid: fcfaec91-6096-44d8-956c-7868d9e874b1
+  alterId: 0
+  cipher: auto
+  tls: true
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /ray
+    headers:
+      Host: lg1.cfcdn1.xyz
+- name: ~17ms | 🏁RELAY-104.17.21.243-1637
+  server: 104.17.21.243
+  port: 443
+  type: vmess
+  uuid: 4cdb016f-f14e-30b3-97d6-453c741a5c80
+  alterId: 1
+  cipher: auto
+  tls: true
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /y475
+    headers:
+      Host: free.frli.xyz
+- name: ~17ms | 🇺🇸 US 988 → tg@nicevpn123
+  server: 172.67.193.36
+  port: 80
+  type: vmess
+  uuid: 92da030f-e7be-40dd-b18a-dc830327c0c7
+  alterId: 0
+  cipher: auto
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /vmess
+  udp: true
+- name: ~17ms | 🇺🇸 US 1282 → tg@nicevpn123
+  server: 172.67.159.13
+  port: 443
+  type: trojan
+  password: 75beb6a0-f893-11ee-9276-1239d0255272
+  sni: us1.test3.net
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: '%2525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252525252Fhowdy'
+    headers:
+      Host: us1.test3.net
+  udp: true
+- alterId: 0
+  cipher: auto
+  name: ~17ms | 02.24|freesub|澳大利亚01
+  network: ws
+  port: 443
+  server: 203.24.108.9
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 56a2188b-2ab7-402c-b9b8-34847fdf0958
+  ws-opts:
+    headers:
+      Host: oplg1.zhujicn2.com
+    path: /
+- name: ~17ms | 未知_🏳️_youtube@资源分享师_ZZ_110
+  password: humanity
+  port: 443
+  server: 104.18.152.97
+  skip-cert-verify: true
+  sni: www.ignitelimit.com
+  type: trojan
+  udp: true
+  ws-opts:
+    path: /assignment
+- name: ~17ms | 🏁RELAY-104.18.28.109-8151
+  server: 104.18.28.109
+  port: 443
+  type: vmess
+  uuid: be74ca03-6a7c-4c88-edc2-c6434ead0cfa
+  alterId: 0
+  cipher: auto
+  tls: true
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /16575
+- name: ~17ms | 🇺🇸US-167.88.62.68-6225
+  server: 167.88.62.68
+  port: 8080
+  type: ss
+  cipher: aes-256-gcm
+  password: KixLvKzwjekG00rm
+- name: ~17ms | 🇯🇵 JP 12 → tg@nicevpn123
+  server: 45.85.119.65
+  port: 8443
+  type: vmess
+  uuid: 2b6ff9f6-00b6-4bc7-e16f-a7f1f4d43e4c
+  alterId: 0
+  cipher: auto
+  tls: true
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /build
+  udp: true
+- name: ~17ms | 🇺🇸 US 1670 → tg@nicevpn123
+  server: 104.19.44.203
+  port: 8080
+  type: vmess
+  uuid: 3fdf9d48-578a-42dc-9fdd-0dfcefa3d0c5
+  alterId: 0
+  cipher: auto
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /?ed=2048&Telegram🇨🇳�@WangCai_8
+  udp: true
+- name: ~17ms | 🏁RELAY-66.81.247.222-7286
+  server: 66.81.247.222
   port: 443
   type: vmess
   uuid: b3a21def-5fcc-47a8-a6a0-a34e29d5288a
@@ -2505,8 +1879,174 @@ proxies:
   network: ws
   ws-opts:
     path: /wss51068
-- name: ~6ms | 🇺🇸 US 194 → tg@nicevpn123
-  server: 104.19.45.188
+- name: ~17ms | 🇺🇸 US 1566 → tg@nicevpn123
+  server: 104.16.43.249
+  port: 2082
+  type: vmess
+  uuid: 753443e5-052c-4476-9cfa-3f434ff2f986
+  alterId: 0
+  cipher: auto
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /ws?ed=2048
+  udp: true
+- name: ~17ms | 美国 804
+  type: vmess
+  network: ws
+  server: www.baldengineer.com
+  port: 443
+  uuid: f584de15-2034-4170-a723-f48c2bae5e0f
+  skip-cert-verify: true
+  tls: true
+  alterId: 0
+  cipher: auto
+  ws-opts:
+    headers:
+      Host: yelan.thelastronin.cloudns.org
+    path: /linkws/afrhms16v.bestxray.buzz
+- alterId: 0
+  cipher: auto
+  name: ~17ms | 02.24|freesub|澳大利亚02
+  network: ws
+  port: 443
+  server: 203.24.108.10
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 17b2a313-37a0-4945-a8e4-e63375506b4a
+  ws-opts:
+    headers:
+      Host: lg10.cfcdn1.xyz
+    path: /
+- name: ~17ms | 未知_🏳️_youtube@资源分享师_ZZ_76
+  password: humanity
+  port: 443
+  server: 104.18.152.175
+  skip-cert-verify: true
+  sni: www.ignitelimit.com
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      Host: www.ignitelimit.com
+    path: /assignment
+- name: ~17ms | 🏁RELAY-104.27.1.129-8087
+  server: 104.27.1.129
+  port: 443
+  type: vmess
+  uuid: 824c58b1-65ba-4680-a609-663a000dbb92
+  alterId: 0
+  cipher: auto
+  tls: true
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /wss13889
+- name: ~17ms | 🏁RELAY-104.31.16.65-8013
+  server: 104.31.16.65
+  port: 443
+  type: vmess
+  uuid: c13277ce-cda6-4d01-cedc-1e3605a0eb72
+  alterId: 0
+  cipher: auto
+  tls: true
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /12796?ed=2048
+- name: ~17ms | 未知_🏳️_youtube@资源分享师_ZZ_115
+  password: humanity
+  port: 443
+  server: 104.16.174.14
+  skip-cert-verify: true
+  sni: www.ignitelimit.com
+  type: trojan
+  udp: true
+  ws-opts:
+    path: /assignment
+- alterId: 0
+  cipher: auto
+  name: ~17ms | 分享日记_10
+  network: ws
+  port: 443
+  server: 172.64.229.21
+  servername: ''
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+  ws-opts:
+    headers:
+      host: vmess.lbw666.dpdns.org
+    path: /ws
+- name: ~17ms | 🏁RELAY-104.18.190.89-8154
+  server: 104.18.190.89
+  port: 8880
+  type: vmess
+  uuid: 4b5e4565-322f-4223-a891-78a84f189726
+  alterId: 0
+  cipher: auto
+  tls: false
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /GdtYWlsLmNvbSJ9LCJjb3V
+- name: '~17ms | 美国 070 #2'
+  type: vmess
+  network: ws
+  server: 172.67.172.120
+  port: 8080
+  uuid: b551aa22-22af-11ee-b8d8-f23c932eb68d
+  skip-cert-verify: true
+  tls: true
+  alterId: 0
+  cipher: auto
+  ws-opts:
+    headers:
+      Host: oiictw.yydsii.com
+    path: /
+- name: ~17ms | 美国 706
+  type: vmess
+  network: ws
+  server: 104.16.61.8
+  port: 8080
+  uuid: f584de15-2034-4170-a723-f48c2bae5e0f
+  skip-cert-verify: true
+  alterId: 0
+  cipher: auto
+  ws-opts:
+    headers:
+      Host: 6c47-butterfly-6c47.yexoji3749.workers.dev
+    path: /afrhms16v.bestxray.buzz/linkws
+- name: ~17ms | 🏁RELAY-162.159.244.36-7801
+  server: 162.159.244.36
+  port: 2095
+  type: vmess
+  uuid: 417d27fb-cb93-3bd8-9bf7-71cd91319821
+  alterId: 0
+  cipher: auto
+  tls: false
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /hgcefomn
+- name: ~17ms | 🏁RELAY-154.92.9.8-7838
+  server: 154.92.9.8
+  port: 443
+  type: vmess
+  uuid: dd41b5cb-b72e-4a8c-c75a-3ecc928d6eb3
+  alterId: 0
+  cipher: auto
+  tls: true
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /blue
+- name: ~17ms | 🇺🇸 US 1834 → tg@nicevpn123
+  server: 104.19.45.222
   port: 2095
   type: vmess
   uuid: 7a737f41-b792-4260-94ff-3d864da67b80
@@ -2518,102 +2058,564 @@ proxies:
   ws-opts:
     path: /
   udp: true
-- name: ~6ms | 🏁RELAY-154.92.9.176-7862
-  server: 154.92.9.176
+- name: ~17ms | 🇺🇸 US 1194 → tg@nicevpn123
+  server: 151.101.195.10
   port: 80
   type: vmess
-  uuid: dd41b5cb-b72e-4a8c-c75a-3ecc928d6eb3
+  uuid: d39a347a-00c9-4f91-9255-7f536c07c5a8
+  alterId: 0
+  cipher: auto
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /aries?ed=2560
+  udp: true
+- name: ~17ms | 🏁RELAY-162.159.245.122-7800
+  server: 162.159.245.122
+  port: 2095
+  type: vmess
+  uuid: 417d27fb-cb93-3bd8-9bf7-71cd91319821
   alterId: 0
   cipher: auto
   tls: false
   skip-cert-verify: false
   network: ws
   ws-opts:
-    path: /blue
-- alterId: 0
-  cipher: auto
-  name: ~6ms | vmess-2159289769
-  network: ws
-  port: 80
-  server: saas.sin.fan
+    path: /hgcefomn
+- name: '~17ms | 美国 189 #2'
   type: vmess
+  network: ws
+  server: 104.21.9.21
+  port: 443
+  uuid: f9ccede9-ca9c-4719-b105-e494742499e3
+  skip-cert-verify: true
+  tls: true
+  alterId: 0
+  cipher: auto
+  ws-opts:
+    headers:
+      Host: kmz3.sassanidempire.com
+    path: /
+- name: ~17ms | 🇺🇸 US 2028 → tg@nicevpn123
+  server: 104.19.44.18
+  port: 80
+  type: vmess
+  uuid: 1cfaad16-d2ba-4c49-af07-d7b9f11f43d0
+  alterId: 0
+  cipher: auto
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /xn--mes53ddysu0o3gl
   udp: true
-  uuid: 08d8a02f-115b-484b-8055-14983e4add13
-- name: ~6ms | 美国 435
-  type: vmess
-  network: ws
-  server: 104.17.121.43
+- name: ~17ms | 🏁RELAY-104.17.232.114-8166
+  server: 104.17.232.114
   port: 443
-  uuid: e9947b42-27ed-401e-b75e-c9ebd357c0f3
-  skip-cert-verify: true
-  tls: true
+  type: vmess
+  uuid: b3a21def-5fcc-47a8-a6a0-a34e29d5288a
   alterId: 0
   cipher: auto
-  ws-opts:
-    headers:
-      Host: omkuzygiv.com
-    path: /
-- alterId: 0
-  cipher: auto
-  country: 🇺🇸US
-  h2-opts: {}
-  http-opts: {}
-  name: ~6ms | 🇳🇱NL²_2|2.5MB/s|44%|GPT⁺|YT-US|X
-  network: ws
-  port: 2053
-  server: nextmi.hajmyab.ir
-  servername: app.hajmyab.ir
-  skip-cert-verify: true
   tls: true
-  type: vmess
-  uuid: 9585636a-54bc-419a-90a1-76c5c6ec74df
-  ws-opts:
-    headers:
-      HOST: app.hajmyab.ir
-    path: /
-- name: '~6ms | 美国 052 #2'
-  type: vmess
-  network: ws
-  server: 104.17.148.22
-  port: 80
-  uuid: 6149b865-0d3c-4472-bf9c-3c61bfafa61a
-  skip-cert-verify: true
-  tls: true
-  alterId: 0
-  cipher: auto
-  ws-opts:
-    headers:
-      Host: 99806388192980142300309475767578.chrsjfklsdjfkljoierfdjklfjlkefeojsdlkfjeoifjsdlkfjweoifjlsdchrs.cyou
-    path: /V2LINE-TELEGRAM-CHANNEL-VMESS-WS
-- alterId: 0
-  cipher: auto
-  name: ~6ms | 02.24|freesub|美国|加利福尼亚|旧金山03
-  network: ws
-  port: 443
-  server: 172.64.154.155
   skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5f64fa65-7b14-49c5-954d-aa15c6bfcacd
+  network: ws
   ws-opts:
-    headers:
-      Host: clash6.ssr-free.xyz
-    path: /dongtaiwang.com
-- name: '~6ms | 美国 411 #2'
+    path: /wss51068
+- name: ~17ms | 美国 1025
   type: vmess
   network: ws
-  server: 173.245.58.11
-  port: 443
-  uuid: 93ea486a-bada-42a4-ac38-d088b320fa1e
+  server: 104.16.60.8
+  port: 8443
+  uuid: 441da342-ce90-441e-bff9-d2ceb55e68ca
   skip-cert-verify: true
   tls: true
   alterId: 0
   cipher: auto
   ws-opts:
     headers:
-      Host: worker-late28ygwuhw.motonob768.workers.dev
-    path: /xmivideo.cfd/linkws
+      Host: vpnsupportfast.vpnsuortfast.workers.dev
+    path: /ivideos.sbs/linkws
+- name: ~17ms | 美国 136
+  type: trojan
+  network: ws
+  server: 104.16.174.12
+  port: 443
+  password: humanity
+  skip-cert-verify: false
+  sni: www.ignitelimit.com
+  ws-opts:
+    headers:
+      Host: www.ignitelimit.com
+    path: /assignment
+- name: ~17ms | 🏁RELAY-172.67.193.109-7708
+  server: 172.67.193.109
+  port: 2095
+  type: vmess
+  uuid: 417d27fb-cb93-3bd8-9bf7-71cd91319821
+  alterId: 0
+  cipher: auto
+  tls: false
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /hgcefomn
+- name: ~17ms | 🇺🇸 US 1707 → tg@nicevpn123
+  server: 104.16.39.145
+  port: 2082
+  type: vmess
+  uuid: f1c67059-9b50-4866-bc0c-a7288c1b920a
+  alterId: 0
+  cipher: auto
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /ws?ed=2048
+  udp: true
+- name: ~17ms | 🇺🇸 US 926 → tg@nicevpn123
+  server: 104.21.238.130
+  port: 80
+  type: vmess
+  uuid: c6b76370-e614-11ee-b531-205c6d5f5d78
+  alterId: 0
+  cipher: auto
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /?ed=2048
+  udp: true
+- name: ~17ms | 未知_🏳️_youtube@资源分享师_ZZ_160
+  password: humanity
+  port: 443
+  server: 104.18.152.152
+  skip-cert-verify: true
+  sni: www.ignitelimit.com
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      Host: www.ignitelimit.com
+    path: /assignment
+- name: ~17ms | 巴西 012
+  type: vmess
+  network: ws
+  server: 188.114.99.0
+  port: 443
+  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
+  skip-cert-verify: true
+  tls: true
+  alterId: 1
+  cipher: auto
+  ws-opts:
+    headers:
+      Host: ophelia.mom
+    path: linkvws
+- name: '~17ms | 巴西 010 #2'
+  type: vmess
+  network: grpc
+  server: 188.114.96.15
+  port: 443
+  uuid: 5b0a489e-e9eb-41b1-902e-d4acad667ba6
+  skip-cert-verify: true
+  tls: true
+  alterId: 0
+  cipher: auto
+- name: ~17ms | 美国 155
+  type: trojan
+  network: ws
+  server: 104.18.152.210
+  port: 443
+  password: humanity
+  skip-cert-verify: false
+  sni: www.ignitelimit.com
+  ws-opts:
+    headers:
+      Host: www.ignitelimit.com
+    path: /assignment
+- name: ~17ms | 🏁RELAY-104.24.154.5-8106
+  server: 104.24.154.5
+  port: 443
+  type: vmess
+  uuid: b3a21def-5fcc-47a8-a6a0-a34e29d5288a
+  alterId: 0
+  cipher: auto
+  tls: true
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /wss51068
+- name: ~17ms | 美国 018
+  type: vmess
+  network: ws
+  server: 162.159.5.6
+  port: 8080
+  uuid: d9c5ec6a-a8d8-4732-8447-56fbd2f93e96
+  tls: false
+  alterId: 0
+  cipher: auto
+  ws-opts:
+    headers:
+      Host: pcs-referenced-camera-concerns.trycloudflare.com
+    path: d9c5ec6a-a8d8-4732-8447-56fbd2f93e96-vm
+- name: ~17ms | 🇺🇸 US 80 → tg@nicevpn123
+  server: 104.21.30.254
+  port: 443
+  type: vmess
+  uuid: 6d9911b0-4e14-44fb-8883-52d14f550cca
+  alterId: 0
+  cipher: auto
+  tls: true
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /vmess
+  udp: true
+- client-fingerprint: chrome
+  name: ~17ms | 🇫🇷法国FR007 0.94MB/s中性 TG@jcnode
+  network: ws
+  password: humanity
+  port: 443
+  server: render.com
+  servername: www.ignitelimit.com
+  skip-cert-verify: false
+  sni: www.ignitelimit.com
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      User-Agent: Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like
+        Gecko) Chrome/54.0.2840.71 Safari/537.36
+    path: /assignment
+- name: ~17ms | trojan-258596218
+  password: MITIVPN
+  port: 443
+  server: 199.232.78.160
+  skip-cert-verify: false
+  sni: ssl.fastly.com
+  type: trojan
+  udp: true
+- name: ~17ms | 🇺🇸 US 2035 → tg@nicevpn123
+  server: 104.19.44.240
+  port: 80
+  type: vmess
+  uuid: 1cfaad16-d2ba-4c49-af07-d7b9f11f43d0
+  alterId: 0
+  cipher: auto
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /xn--mes53ddysu0o3gl
+  udp: true
+- name: '~17ms | 美国 392 #2'
+  type: vmess
+  network: ws
+  server: www.wto.org
+  port: 443
+  uuid: f12302a6-a99c-4ff4-b333-cb5b48ec73ea
+  skip-cert-verify: true
+  tls: true
+  alterId: 0
+  cipher: auto
+  ws-opts:
+    headers:
+      Host: www.wto.org
+    path: f12302a6-a99c-4ff4-b333-cb5b48ec73ea-vm
+- name: ~17ms | 🇺🇸 US 927 → tg@nicevpn123
+  server: 104.19.45.162
+  port: 2095
+  type: vmess
+  uuid: 7a737f41-b792-4260-94ff-3d864da67b80
+  alterId: 0
+  cipher: auto
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+  udp: true
+- name: ~17ms | 🏁RELAY-104.31.16.44-8033
+  server: 104.31.16.44
+  port: 80
+  type: vmess
+  uuid: 8abe9496-5e24-4e49-b566-dcf86116017d
+  alterId: 0
+  cipher: auto
+  tls: false
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /i99LgvSaslbsPLLQQ7j6Z
+- name: ~17ms | 美国 245
+  type: vmess
+  network: ws
+  server: 104.19.3.32
+  port: 443
+  uuid: 9e6ceeff-2546-3690-ac00-6fcdf31dec94
+  skip-cert-verify: true
+  tls: true
+  alterId: 1
+  cipher: auto
+  ws-opts:
+    headers:
+      Host: v2fly.samrt.website
+    path: /
+- name: ~17ms | 🇺🇸 US 1572 → tg@nicevpn123
+  server: 104.19.45.179
+  port: 2095
+  type: vmess
+  uuid: 7a737f41-b792-4260-94ff-3d864da67b80
+  alterId: 0
+  cipher: auto
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+  udp: true
+- name: ~17ms | 巴西 020
+  type: vmess
+  network: ws
+  server: 188.114.99.134
+  port: 443
+  uuid: edbb1059-1633-4271-b66e-ed4fba47a1bf
+  skip-cert-verify: true
+  tls: true
+  alterId: 0
+  cipher: auto
+  ws-opts:
+    headers:
+      Host: linde06.indiavideo.sbs
+    path: /linkws
+- name: ~17ms | 美国 655
+  type: vmess
+  network: ws
+  server: 141.101.114.114
+  port: 80
+  uuid: 4bf074f4-7e9c-4e4b-a10d-156e26199729
+  skip-cert-verify: true
+  alterId: 0
+  cipher: auto
+  ws-opts:
+    headers:
+      Host: us03s.5d8ecf82.cfd
+    path: /
+- name: ~17ms | 🏁RELAY-159.246.55.180-7820
+  server: 159.246.55.180
+  port: 443
+  type: vmess
+  uuid: 1af4ba3d-e60f-4f83-b38b-23fc181f676d
+  alterId: 0
+  cipher: auto
+  tls: true
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /11201
+- name: ~17ms | 🇺🇸 US 1256 → tg@nicevpn123
+  server: 104.16.39.102
+  port: 2082
+  type: vmess
+  uuid: f1c67059-9b50-4866-bc0c-a7288c1b920a
+  alterId: 0
+  cipher: auto
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /ws?ed=2048
+  udp: true
+- name: ~17ms | 🇺🇸 US 744 → tg@nicevpn123
+  server: 104.19.49.99
+  port: 443
+  type: vmess
+  uuid: 5840ab2d-ab59-4eb0-9dea-122d0fbbd2d9
+  alterId: 0
+  cipher: auto
+  tls: true
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+  udp: true
+- name: ~17ms | 美国 1023
+  type: vmess
+  network: ws
+  server: 104.26.5.103
+  port: 2086
+  uuid: e9e3cc13-db48-4cc1-8c24-7626439a5339
+  skip-cert-verify: true
+  alterId: 0
+  cipher: auto
+  ws-opts:
+    headers:
+      Host: ip1.1789034.xyz
+    path: github.com/Alvin9999
+- name: ~17ms | 未知_🏳️_youtube@资源分享师_ZZ_111
+  password: humanity
+  port: 443
+  server: 104.17.111.3
+  skip-cert-verify: true
+  sni: www.ignitelimit.com
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      Host: www.ignitelimit.com
+    path: /assignment
+- name: ~17ms | 🏁RELAY-104.17.14.48-8169
+  server: 104.17.14.48
+  port: 443
+  type: vmess
+  uuid: 8f28bbbd-7dc3-4427-a8a7-595796d9ff7d
+  alterId: 0
+  cipher: auto
+  tls: true
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /vmess
+- name: ~17ms | 🇺🇸 US 257 → tg@nicevpn123
+  server: 104.19.45.223
+  port: 2095
+  type: vmess
+  uuid: 7a737f41-b792-4260-94ff-3d864da67b80
+  alterId: 0
+  cipher: auto
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+  udp: true
+- name: ~17ms | 🇺🇸 US 195 → tg@nicevpn123
+  server: 104.19.45.82
+  port: 2095
+  type: vmess
+  uuid: 7a737f41-b792-4260-94ff-3d864da67b80
+  alterId: 0
+  cipher: auto
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+  udp: true
+- name: ~17ms | 🏁RELAY-104.31.16.29-8063
+  server: 104.31.16.29
+  port: 80
+  type: vmess
+  uuid: 8abe9496-5e24-4e49-b566-dcf86116017d
+  alterId: 0
+  cipher: auto
+  tls: false
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /i99LgvSaslbsPLLQQ7j6Z
+- name: '~17ms | 美国 394 #2'
+  type: vmess
+  network: ws
+  server: 172.67.133.78
+  port: 2053
+  uuid: 5a5aadc2-8834-4e7b-895b-74ad155fbf24
+  skip-cert-verify: true
+  tls: true
+  alterId: 0
+  cipher: auto
+  ws-opts:
+    headers:
+      Host: v2ray.ibgfw.top
+    path: /vVNUJOgb/
+- name: ~17ms | 🇺🇸 US 898 → tg@nicevpn123
+  server: 104.16.42.187
+  port: 2082
+  type: vmess
+  uuid: f7fe7b40-5eb2-450b-bee7-86e2ff2c97be
+  alterId: 0
+  cipher: auto
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /ws?ed=2048
+  udp: true
+- alterId: 0
+  cipher: auto
+  name: ~17ms | 🇺🇸美国US044 1.81MB/s中性 TG@jcnode
+  network: ws
+  port: 443
+  server: US032013.ssgreen.org
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 4f76458c-d555-4bd5-a610-31324685251a
+  ws-opts:
+    path: /wes
+- name: ~17ms | 🇺🇸 US 1185 → tg@nicevpn123
+  server: 172.67.174.63
+  port: 443
+  type: vmess
+  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
+  alterId: 0
+  cipher: auto
+  tls: true
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /linkvws
+  udp: true
+- name: ~17ms | 巴西 025
+  type: vmess
+  network: grpc
+  server: 188.114.97.8
+  port: 2087
+  uuid: e3a464d7-ad51-42ee-8059-220154797b50
+  skip-cert-verify: true
+  tls: true
+  alterId: 0
+  cipher: auto
+- name: ~17ms | 美国 244
+  type: vmess
+  network: ws
+  server: 104.26.12.72
+  port: 443
+  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
+  skip-cert-verify: true
+  tls: true
+  alterId: 0
+  cipher: auto
+  ws-opts:
+    headers:
+      Host: cake.capellare.com
+    path: /linkvws
+- name: ~17ms | 🏁RELAY-104.24.189.34-8103
+  server: 104.24.189.34
+  port: 443
+  type: vmess
+  uuid: 824c58b1-65ba-4680-a609-663a000dbb92
+  alterId: 0
+  cipher: auto
+  tls: true
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /wss13889
+- name: ~17ms | 美国 425
+  type: vmess
+  network: ws
+  server: upload.ir
+  port: 80
+  uuid: 06c2b568-b7df-4e80-9031-c83569397db4
+  skip-cert-verify: true
+  alterId: 0
+  cipher: auto
+  ws-opts:
+    headers:
+      Host: upload.ir
+    path: /vmess
 proxy-groups:
 - name: FAST
   type: url-test
@@ -2621,214 +2623,226 @@ proxy-groups:
   interval: 180
   tolerance: 50
   proxies:
-  - 66ms | 🇺🇸_US_美国_IPV4 (7)
-  - 67ms | 🇺🇸 机场推荐:dafei.de 美国 89_IPV4
+  - 21ms | 🇫🇷FR_252|617KB/s|M003-260806
+  - 21ms | 🇫🇷FR_251|929KB/s|M003-260806
+  - 22ms | 🇫🇷FR_254|901KB/s|M003-260806
+  - 22ms | 🇫🇷FR_250|896KB/s|M003-260806
+  - 23ms | 🇫🇷FR_115|732KB/s|B007-260618
+  - 23ms | 🇫🇷FR_122|527KB/s|M003-260806
+  - 23ms | 🇫🇷FR_253|463KB/s|M003-260806
+  - 24ms | 🇫🇷FR_123|675KB/s|M003-260806
+  - 77ms | 🇺🇸US_239|75KB/s|M003-260806
+  - 86ms | 🇺🇸US_216|189KB/s|M003-260806
+  - 90ms | qilan.de | US Louis Downtown | 40.1MB/S HOST
+  - 102ms | 🇺🇸US_301|180KB/s|M003-260806
+  - 189ms | 🇺🇸US_299|165KB/s|M003-260806
+  - '494ms | 美国 071 #2'
 - name: AUTO
   type: url-test
   url: http://cp.cloudflare.com/generate_204
   interval: 600
   tolerance: 80
   proxies: &id001
-  - 66ms | 🇺🇸_US_美国_IPV4 (7)
-  - 67ms | 🇺🇸 机场推荐:dafei.de 美国 89_IPV4
-  - ~5ms | 美国 744
-  - ~5ms | 美国 144
-  - ~5ms | 美国 052
-  - '~5ms | 美国 153 #2'
-  - ~5ms | 美国 1042
-  - ~5ms | 🇺🇸 US 794 → tg@nicevpn123
-  - ~5ms | 🏁RELAY-104.31.16.58-8021
-  - ~5ms | 美国 1025
-  - ~5ms | 🏁RELAY-154.92.9.174-7863
-  - ~5ms | 未知_🏳️_youtube@资源分享师_ZZ_113
-  - ~5ms | 🇺🇸 US 1002 → tg@nicevpn123
-  - ~5ms | 🏁RELAY-172.67.122.83-7735
-  - ~5ms | 俄罗斯 016
-  - ~5ms | 🇫🇷FR_184|319KB/s|M003-260806
-  - ~5ms | 美国 747
-  - ~5ms | 🇺🇸 US 1997 → tg@nicevpn123
-  - ~5ms | 🇺🇸 US 1996 → tg@nicevpn123
-  - ~5ms | 🇵🇱PL²_5|6.3MB/s|GPT⁺|X|[广播|住宅拨号]
-  - ~5ms | 🇫🇷法国FR006 1.13MB/s中性 TG@jcnode
-  - ~5ms | 🏁RELAY-104.21.81.238-8111
-  - ~5ms | 🏁RELAY-154.92.9.253-7850
-  - ~5ms | 巴西 012
-  - ~5ms | 🏁RELAY-104.19.173.68-1578
-  - ~5ms | 🏁RELAY-154.92.9.156-7866
-  - ~5ms | 未知_🏳️_youtube@资源分享师_ZZ_209
-  - ~5ms | 🇺🇸 US 1374 → tg@nicevpn123
-  - ~5ms | 未知_🏳️_youtube@资源分享师_ZZ_120
-  - ~5ms | 美国 055
-  - ~5ms | 美国 115
-  - ~5ms | 🏁RELAY-104.31.16.35-8043
-  - ~5ms | 🏁RELAY-104.21.16.156-1365
-  - ~5ms | 🇺🇸 US 2001 → tg@nicevpn123
-  - ~5ms | 🇺🇸 US 1987 → tg@nicevpn123
-  - ~5ms | 美国 468
-  - ~5ms | 荷兰 024
-  - '~5ms | 美国 387 #2'
-  - ~6ms | 🇺🇸 US 784 → tg@nicevpn123
-  - ~6ms | 🏁RELAY-23.227.38.39-0107
-  - ~6ms | 美国 701
-  - ~6ms | 美国 697
-  - ~6ms | 🏁RELAY-23.227.38.22-1448
-  - '~6ms | 美国 038 #2'
-  - ~6ms | 🇺🇸US_338|72KB/s|M003-260806
-  - ~6ms | 美国 157
-  - ~6ms | 美国 745
-  - ~6ms | 美国 970
-  - ~6ms | 美国079
-  - ~6ms | 🇺🇸 US 1550 → tg@nicevpn123
-  - ~6ms | 美国 109
-  - ~6ms | trojan-11668
-  - ~6ms | 🏁RELAY-154.92.9.191-7859
-  - ~6ms | 🏁RELAY-172.67.103.86-7741
-  - ~6ms | 🇺🇸 US 1670 → tg@nicevpn123
-  - ~6ms | qilan.de | US VMESS 26063 | 22.3MB/S HOST
-  - ~6ms | 🏁RELAY-104.31.16.28-8067
-  - '~6ms | 美国 414 #2'
-  - '~6ms | 英国 013 #2'
-  - ~6ms | 🏴‍☠_3Relay_🇺🇸US-🇺🇸US_1180|6.7MB/s|X
-  - ~6ms | 美国 427
-  - ~6ms | 美国 142
-  - ~6ms | 🇺🇸 US 1221 → tg@nicevpn123
-  - ~6ms | 🏁RELAY-141.193.213.10-0102
-  - ~6ms | 🇺🇸 US 1301 → tg@nicevpn123
-  - '~6ms | 美国 399 #2'
-  - ~6ms | 🇺🇸 US 1944 → tg@nicevpn123
-  - ~6ms | 🇺🇸 US 1649 → tg@nicevpn123
-  - ~6ms | 美国 148
-  - ~6ms | trojan-232939919
-  - ~6ms | 未知_🏳️_youtube@资源分享师_ZZ_174
-  - ~6ms | 🏁RELAY-104.19.223.127-8145
-  - ~6ms | 🏁RELAY-104.21.91.112-1349
-  - ~6ms | 🏁RELAY-188.114.99.9-0082
-  - ~6ms | 🇺🇸 US 1209 → tg@nicevpn123
-  - ~6ms | 🇺🇸 US 1933 → tg@nicevpn123
-  - ~6ms | 🏁RELAY-104.31.16.32-8047
-  - ~6ms | 🇺🇸 US 1999 → tg@nicevpn123
-  - ~6ms | 🇺🇸 US 469 → tg@nicevpn123
-  - ~6ms | IT 9 → tg@nicevpn123
-  - ~6ms | 🏁RELAY-104.27.0.1-0265
-  - ~6ms | 美国 090
-  - ~6ms | 🇺🇸美国US044 1.81MB/s中性 TG@jcnode
-  - ~6ms | 🏁RELAY-172.67.175.148-2346
-  - ~6ms | 🏁RELAY-172.67.73.208-1554
-  - ~6ms | 🏁RELAY-104.31.16.41-8035
-  - '~6ms | 美国 170 #2'
-  - ~6ms | 🇫🇷法国FR005 1.22MB/s中性 TG@jcnode
-  - ~6ms | 🇺🇸 US 61 → tg@nicevpn123
-  - ~6ms | 荷兰 019
-  - ~6ms | 🏁RELAY-147.185.161.169-7912
-  - ~6ms | 美国 426
-  - ~6ms | 🏁RELAY-154.92.9.73-7840
-  - ~6ms | 🏁RELAY-203.30.188.189-1532
-  - '~6ms | 美国 407 #2'
-  - ~6ms | 🇺🇸 US 168 → tg@nicevpn123
-  - ~6ms | 🇺🇸 US 2008 → tg@nicevpn123
-  - ~6ms | 🇫🇷FR_181|954KB/s|M003-260806
-  - ~6ms | 美国 069
-  - ~6ms | 🇺🇸 US 1868 → tg@nicevpn123
-  - ~6ms | 🏁RELAY-190.93.246.41-7607
-  - ~6ms | 🏁RELAY-203.30.191.8-2007
-  - ~6ms | trojan-222616514
-  - ~6ms | 🏁RELAY-154.92.9.162-7865
-  - '~6ms | 巴西 009 #2'
-  - ~6ms | 🏁RELAY-172.67.131.245-7731
-  - ~6ms | 🏁RELAY-104.25.235.38-8089
-  - ~6ms | 未知_🏳️_youtube@资源分享师_ZZ_115
-  - ~6ms | 🇺🇸 US 1652 → tg@nicevpn123
-  - ~6ms | 🇺🇸 US 1534 → tg@nicevpn123
-  - ~6ms | 未知_🏳️_youtube@资源分享师_ZZ_169
-  - ~6ms | 🏁RELAY-104.26.4.57-2483
-  - ~6ms | 美国 164
-  - ~6ms | 🏁RELAY-154.92.9.3-7848
-  - ~6ms | 美国 204
-  - ~6ms | 🇺🇸 US 441 → tg@nicevpn123
-  - ~6ms | 🏁RELAY-154.92.9.58-7845
-  - ~6ms | 未知_🏳️_youtube@资源分享师_ZZ_141
-  - ~6ms | 🏁RELAY-154.92.9.132-7871
-  - ~6ms | 美国 612
-  - ~6ms | 🏁RELAY-154.92.9.56-7846
-  - '~6ms | 英国 024 #2'
-  - '~6ms | 美国 360 #2'
-  - ~6ms | 美国 212
-  - ~6ms | 荷兰 001
-  - ~6ms | 🇺🇸 US 1462 → tg@nicevpn123
-  - ~6ms | 🇺🇸 US 927 → tg@nicevpn123
-  - ~6ms | 🏁RELAY-104.24.255.191-8097
-  - ~6ms | 未知_🏳️_youtube@资源分享师_ZZ_76
-  - ~6ms | 🇺🇸 US 928 → tg@nicevpn123
-  - ~6ms | 🇩🇪德国DE130 测速未知中性 TG@jcnode
-  - ~6ms | 🏁RELAY-104.21.79.246-8115
-  - ~6ms | 美国 627
-  - ~6ms | 美国 403
-  - ~6ms | 🇺🇸 US 730 → tg@nicevpn123
-  - ~6ms | 美国 171
-  - ~6ms | qilan.de | US VMESS 68906 | 2.2MB/S HOST
-  - ~6ms | 🏁RELAY-172.67.199.34-2197
-  - ~6ms | 🇺🇸 US 1183 → tg@nicevpn123
-  - ~6ms | 🏁RELAY-104.27.69.12-8080
-  - '~6ms | 美国 415 #2'
-  - ~6ms | 🇺🇸 US 1208 → tg@nicevpn123
-  - ~6ms | 🇺🇸 US 1172 → tg@nicevpn123
-  - ~6ms | 🇺🇸 US 1512 → tg@nicevpn123
-  - ~6ms | 🏁RELAY-188.114.99.11-0012
-  - ~6ms | 🇺🇸 US 86 → tg@nicevpn123
-  - ~6ms | 🇺🇸 US 1995 → tg@nicevpn123
-  - ~6ms | 🏁RELAY-172.67.79.117-4710
-  - ~6ms | 美国 151
-  - '~6ms | 美国 379 #2'
-  - '~6ms | 巴西 001 #2'
-  - ~6ms | 美国 016
-  - ~6ms | 美国  YouTube@小青科学网_308
-  - ~6ms | 🇺🇸 US 2002 → tg@nicevpn123
-  - ~6ms | 🏁RELAY-104.16.219.230-8176
-  - ~6ms | 美国 244
-  - ~6ms | 美国 636
-  - ~6ms | 🏁RELAY-104.16.8.3-8174
-  - ~6ms | 🇫🇷FR_178|990KB/s|M003-260806
-  - ~6ms | 美国  YouTube@小青科学网_138
-  - ~6ms | IT 17 → tg@nicevpn123
-  - ~6ms | 美国 633
-  - '~6ms | 美国 211 #2'
-  - ~6ms | 🏁RELAY-162.159.36.103-7791
-  - ~6ms | 🇺🇸 US 1247 → tg@nicevpn123
-  - '~6ms | 美国 412 #2'
-  - ~6ms | 🇺🇸 US 648 → tg@nicevpn123
-  - ~6ms | 🏁RELAY-172.67.191.167-7714
-  - ~6ms | BG 7 → tg@nicevpn123
-  - ~6ms | 美国 095
-  - ~6ms | 🏁RELAY-104.19.36.160-1579
-  - ~6ms | 🏁RELAY-154.92.9.81-7835
-  - ~6ms | 🇺🇸 US 1007 → tg@nicevpn123
-  - ~6ms | 🏁RELAY-154.92.9.29-7849
-  - ~6ms | 🇺🇸 US 192 → tg@nicevpn123
-  - ~6ms | 🏁RELAY-172.64.150.57-4205
-  - ~6ms | 🇺🇸 US 1290 → tg@nicevpn123
-  - ~6ms | 🏁RELAY-203.23.104.45-7565
-  - ~6ms | 🇺🇸 US 544 → tg@nicevpn123
-  - ~6ms | 🏁RELAY-154.92.9.171-7864
-  - ~6ms | 美国 698
-  - ~6ms | 美国 737
-  - ~6ms | 🇺🇸 US 925 → tg@nicevpn123
-  - ~6ms | 美国 139
-  - ~6ms | 未知_🏳️_youtube@资源分享师_ZZ_204
-  - ~6ms | 🇺🇸 US 326 → tg@nicevpn123
-  - ~6ms | 🇺🇸 US 16 → tg@nicevpn123
-  - ~6ms | 🏁RELAY-154.92.9.197-7858
-  - ~6ms | 🏁RELAY-104.25.107.206-8095
-  - ~6ms | 🏁RELAY-104.31.16.3-8051
-  - ~6ms | KZ哈萨克斯坦(https://awkj.cf/ky注册体验流媒体机场)youtube阿伟科技
-  - ~6ms | 🏁RELAY-104.27.115.85-8086
-  - ~6ms | 🇺🇸 US 194 → tg@nicevpn123
-  - ~6ms | 🏁RELAY-154.92.9.176-7862
-  - ~6ms | vmess-2159289769
-  - ~6ms | 美国 435
-  - ~6ms | 🇳🇱NL²_2|2.5MB/s|44%|GPT⁺|YT-US|X
-  - '~6ms | 美国 052 #2'
-  - ~6ms | 02.24|freesub|美国|加利福尼亚|旧金山03
-  - '~6ms | 美国 411 #2'
+  - 21ms | 🇫🇷FR_252|617KB/s|M003-260806
+  - 21ms | 🇫🇷FR_251|929KB/s|M003-260806
+  - 22ms | 🇫🇷FR_254|901KB/s|M003-260806
+  - 22ms | 🇫🇷FR_250|896KB/s|M003-260806
+  - 23ms | 🇫🇷FR_115|732KB/s|B007-260618
+  - 23ms | 🇫🇷FR_122|527KB/s|M003-260806
+  - 23ms | 🇫🇷FR_253|463KB/s|M003-260806
+  - 24ms | 🇫🇷FR_123|675KB/s|M003-260806
+  - 77ms | 🇺🇸US_239|75KB/s|M003-260806
+  - 86ms | 🇺🇸US_216|189KB/s|M003-260806
+  - 90ms | qilan.de | US Louis Downtown | 40.1MB/S HOST
+  - 102ms | 🇺🇸US_301|180KB/s|M003-260806
+  - 189ms | 🇺🇸US_299|165KB/s|M003-260806
+  - '494ms | 美国 071 #2'
+  - ~17ms | 🇺🇸 US 1151 → tg@nicevpn123
+  - ~17ms | 🇺🇸 US 595 → tg@nicevpn123
+  - ~17ms | 🏁RELAY-104.25.188.126-8093
+  - ~17ms | 美国 417
+  - ~17ms | 美国_🇺🇸_youtube@资源分享师_US_147
+  - ~17ms | 🇺🇸 US 112 → tg@nicevpn123
+  - ~17ms | 🏁RELAY-162.159.242.211-7805
+  - '~17ms | 美国 414 #2'
+  - ~17ms | 🇯🇵日本JP065 0.77MB/s纯净 TG@jcnode
+  - ~17ms | 美国_🇺🇸_youtube@资源分享师_US_3
+  - ~17ms | 美国 633
+  - ~17ms | 美国 019
+  - ~17ms | 美国 712
+  - ~17ms | 🏁RELAY-172.64.229.223-7751
+  - ~17ms | trojan-2519801
+  - ~17ms | 🇺🇸 US 704 → tg@nicevpn123
+  - ~17ms | 🇺🇸 US 1761 → tg@nicevpn123
+  - ~17ms | 🇺🇸US_302|262KB/s|M003-260806
+  - ~17ms | 🏁RELAY-104.31.16.37-8039
+  - ~17ms | 美国 698
+  - ~17ms | 🇺🇸 US 1005 → tg@nicevpn123
+  - ~17ms | 丹麦 004
+  - '~17ms | 美国 148 #2'
+  - ~17ms | 🏁RELAY-104.31.16.32-8047
+  - ~17ms | 🇺🇸 US 2025 → tg@nicevpn123
+  - ~17ms | 🇺🇸 US 2002 → tg@nicevpn123
+  - ~17ms | 🇯🇵日本JP027 1.44MB/s纯净 TG@jcnode
+  - ~17ms | 02.24|freesub|伯利兹|Belize01
+  - '~17ms | 美国 362 #2'
+  - ~17ms | 未知_🏳️_youtube@资源分享师_ZZ_161
+  - ~17ms | 🏁RELAY-104.24.208.25-8099
+  - ~17ms | 🏁RELAY-104.31.16.26-8069
+  - ~17ms | 🇺🇸 US 1969 → tg@nicevpn123
+  - ~17ms | 🇺🇸 US 154 → tg@nicevpn123
+  - ~17ms | 🏁RELAY-172.67.216.80-7696
+  - ~17ms | 🏁RELAY-162.159.241.242-7808
+  - ~17ms | 🇺🇸 US 1503 → tg@nicevpn123
+  - ~17ms | 未知_🏳️_youtube@资源分享师_ZZ_120
+  - ~17ms | 美国 220
+  - ~17ms | 🇺🇸US_298|88KB/s|M003-260806
+  - ~17ms | trojan-250743440
+  - ~17ms | 🏁RELAY-104.31.16.210-8073
+  - ~17ms | 🏁RELAY-104.24.225.78-8098
+  - ~17ms | 🏁RELAY-104.31.16.213-8072
+  - ~17ms | 🇺🇸 US 1780 → tg@nicevpn123
+  - ~17ms | 🏁RELAY-104.31.16.35-8042
+  - ~17ms | 🏁RELAY-23.227.38.33-0596
+  - ~17ms | 🇺🇸US-75.2.65.169-7117
+  - ~17ms | 荷兰 023
+  - ~17ms | 🇺🇸 US 1949 → tg@nicevpn123
+  - ~17ms | 🏁RELAY-23.227.38.38-1545
+  - ~17ms | 巴西 008
+  - ~17ms | 🇺🇸 US 432 → tg@nicevpn123
+  - ~17ms | 🇺🇸 US 337 → tg@nicevpn123
+  - ~17ms | 美国 662
+  - ~17ms | 🇺🇸 US 1706 → tg@nicevpn123
+  - ~17ms | 🏁RELAY-23.227.38.22-1448
+  - ~17ms | 🇫🇷法国FR006 1.13MB/s中性 TG@jcnode
+  - ~17ms | 🏁RELAY-172.67.215.250-4665
+  - ~17ms | 美国 668
+  - ~17ms | 🇺🇸 US 745 → tg@nicevpn123
+  - ~17ms | 🇺🇸 US 192 → tg@nicevpn123
+  - ~17ms | 🇺🇸US²_6|3.8MB/s|GPT⁺|X
+  - ~17ms | 🏁RELAY-162.159.242.143-7807
+  - ~17ms | 🏁RELAY-141.193.213.21-1688
+  - ~17ms | 🏁RELAY-203.30.189.191-0087
+  - ~17ms | 🇺🇸 US 1729 → tg@nicevpn123
+  - ~17ms | 🇺🇸 US 1817 → tg@nicevpn123
+  - ~17ms | 未知_🏳️_youtube@资源分享师_ZZ_126
+  - ~17ms | 🇺🇸US²_5|4.8MB/s|GPT|YT|X|[原生|机房]
+  - ~17ms | 🇺🇸 US 677 → tg@nicevpn123
+  - ~17ms | 🏁RELAY-104.24.206.115-8101
+  - ~17ms | 🏁RELAY-154.92.9.177-7861
+  - ~17ms | 🏁RELAY-104.19.208.207-8146
+  - ~17ms | 🇺🇸 US 2032 → tg@nicevpn123
+  - ~17ms | 美国 400
+  - ~17ms | 🇺🇸 US 580 → tg@nicevpn123
+  - ~17ms | trojan-250743441
+  - ~17ms | 🏁RELAY-154.92.9.51-7847
+  - ~17ms | 🏁RELAY-23.227.38.21-1504
+  - ~17ms | 🇺🇸 US 756 → tg@nicevpn123
+  - ~17ms | 🇺🇸US²_3|1.5MB/s|X
+  - ~17ms | 🇺🇸 US 1359 → tg@nicevpn123
+  - ~17ms | 🇺🇸 US 788 → tg@nicevpn123
+  - ~17ms | 🇺🇸 US 925 → tg@nicevpn123
+  - ~17ms | 🇺🇸 US 1743 → tg@nicevpn123
+  - ~17ms | 🏁RELAY-104.19.110.34-1619
+  - ~17ms | 🇺🇸 US 1938 → tg@nicevpn123
+  - ~17ms | 🏁RELAY-104.31.16.196-8077
+  - ~17ms | trojan-16166
+  - ~17ms | 🏁RELAY-104.18.7.138-1596
+  - ~17ms | 🇺🇸 US 845 → tg@nicevpn123
+  - ~17ms | 🏁RELAY-172.64.88.109-7747
+  - ~17ms | 🏁RELAY-104.21.79.246-8115
+  - ~17ms | 🏁RELAY-172.64.153.155-1356
+  - ~17ms | 🇺🇸 US 1628 → tg@nicevpn123
+  - ~17ms | 俄罗斯 016
+  - ~17ms | 美国 611
+  - ~17ms | 🏁RELAY-172.64.90.210-7746
+  - ~17ms | 🇺🇸 US 1605 → tg@nicevpn123
+  - ~17ms | 美国 235
+  - ~17ms | 美国 695
+  - ~17ms | 🏁RELAY-185.162.228.229-1430
+  - ~17ms | 🇺🇸美国US063 1.75MB/s中性 TG@jcnode
+  - ~17ms | 🏁RELAY-188.114.99.10-1508
+  - ~17ms | 🇺🇸 US 1003 → tg@nicevpn123
+  - ~17ms | 美国 967
+  - ~17ms | 🇺🇸 US 1916 → tg@nicevpn123
+  - ~17ms | trojan-250743436
+  - ~17ms | 美国 743
+  - ~17ms | 🇺🇸 US 358 → tg@nicevpn123
+  - ~17ms | 美国 016
+  - ~17ms | 🏁RELAY-172.66.154.167-1739
+  - ~17ms | trojan-222616506
+  - ~17ms | 🇺🇸 US 1153 → tg@nicevpn123
+  - '~17ms | 美国 389 #2'
+  - ~17ms | trojan-232939919
+  - ~17ms | 🏁RELAY-141.101.114.133-1402
+  - ~17ms | 🏁RELAY-104.17.21.243-1637
+  - ~17ms | 🇺🇸 US 988 → tg@nicevpn123
+  - ~17ms | 🇺🇸 US 1282 → tg@nicevpn123
+  - ~17ms | 02.24|freesub|澳大利亚01
+  - ~17ms | 未知_🏳️_youtube@资源分享师_ZZ_110
+  - ~17ms | 🏁RELAY-104.18.28.109-8151
+  - ~17ms | 🇺🇸US-167.88.62.68-6225
+  - ~17ms | 🇯🇵 JP 12 → tg@nicevpn123
+  - ~17ms | 🇺🇸 US 1670 → tg@nicevpn123
+  - ~17ms | 🏁RELAY-66.81.247.222-7286
+  - ~17ms | 🇺🇸 US 1566 → tg@nicevpn123
+  - ~17ms | 美国 804
+  - ~17ms | 02.24|freesub|澳大利亚02
+  - ~17ms | 未知_🏳️_youtube@资源分享师_ZZ_76
+  - ~17ms | 🏁RELAY-104.27.1.129-8087
+  - ~17ms | 🏁RELAY-104.31.16.65-8013
+  - ~17ms | 未知_🏳️_youtube@资源分享师_ZZ_115
+  - ~17ms | 分享日记_10
+  - ~17ms | 🏁RELAY-104.18.190.89-8154
+  - '~17ms | 美国 070 #2'
+  - ~17ms | 美国 706
+  - ~17ms | 🏁RELAY-162.159.244.36-7801
+  - ~17ms | 🏁RELAY-154.92.9.8-7838
+  - ~17ms | 🇺🇸 US 1834 → tg@nicevpn123
+  - ~17ms | 🇺🇸 US 1194 → tg@nicevpn123
+  - ~17ms | 🏁RELAY-162.159.245.122-7800
+  - '~17ms | 美国 189 #2'
+  - ~17ms | 🇺🇸 US 2028 → tg@nicevpn123
+  - ~17ms | 🏁RELAY-104.17.232.114-8166
+  - ~17ms | 美国 1025
+  - ~17ms | 美国 136
+  - ~17ms | 🏁RELAY-172.67.193.109-7708
+  - ~17ms | 🇺🇸 US 1707 → tg@nicevpn123
+  - ~17ms | 🇺🇸 US 926 → tg@nicevpn123
+  - ~17ms | 未知_🏳️_youtube@资源分享师_ZZ_160
+  - ~17ms | 巴西 012
+  - '~17ms | 巴西 010 #2'
+  - ~17ms | 美国 155
+  - ~17ms | 🏁RELAY-104.24.154.5-8106
+  - ~17ms | 美国 018
+  - ~17ms | 🇺🇸 US 80 → tg@nicevpn123
+  - ~17ms | 🇫🇷法国FR007 0.94MB/s中性 TG@jcnode
+  - ~17ms | trojan-258596218
+  - ~17ms | 🇺🇸 US 2035 → tg@nicevpn123
+  - '~17ms | 美国 392 #2'
+  - ~17ms | 🇺🇸 US 927 → tg@nicevpn123
+  - ~17ms | 🏁RELAY-104.31.16.44-8033
+  - ~17ms | 美国 245
+  - ~17ms | 🇺🇸 US 1572 → tg@nicevpn123
+  - ~17ms | 巴西 020
+  - ~17ms | 美国 655
+  - ~17ms | 🏁RELAY-159.246.55.180-7820
+  - ~17ms | 🇺🇸 US 1256 → tg@nicevpn123
+  - ~17ms | 🇺🇸 US 744 → tg@nicevpn123
+  - ~17ms | 美国 1023
+  - ~17ms | 未知_🏳️_youtube@资源分享师_ZZ_111
+  - ~17ms | 🏁RELAY-104.17.14.48-8169
+  - ~17ms | 🇺🇸 US 257 → tg@nicevpn123
+  - ~17ms | 🇺🇸 US 195 → tg@nicevpn123
+  - ~17ms | 🏁RELAY-104.31.16.29-8063
+  - '~17ms | 美国 394 #2'
+  - ~17ms | 🇺🇸 US 898 → tg@nicevpn123
+  - ~17ms | 🇺🇸美国US044 1.81MB/s中性 TG@jcnode
+  - ~17ms | 🇺🇸 US 1185 → tg@nicevpn123
+  - ~17ms | 巴西 025
+  - ~17ms | 美国 244
+  - ~17ms | 🏁RELAY-104.24.189.34-8103
+  - ~17ms | 美国 425
 - name: AUTO-GOOGLE
   type: url-test
   url: http://www.gstatic.com/generate_204
@@ -2842,205 +2856,205 @@ proxy-groups:
   - AUTO
   - AUTO-GOOGLE
   - DIRECT
-  - 66ms | 🇺🇸_US_美国_IPV4 (7)
-  - 67ms | 🇺🇸 机场推荐:dafei.de 美国 89_IPV4
-  - ~5ms | 美国 744
-  - ~5ms | 美国 144
-  - ~5ms | 美国 052
-  - '~5ms | 美国 153 #2'
-  - ~5ms | 美国 1042
-  - ~5ms | 🇺🇸 US 794 → tg@nicevpn123
-  - ~5ms | 🏁RELAY-104.31.16.58-8021
-  - ~5ms | 美国 1025
-  - ~5ms | 🏁RELAY-154.92.9.174-7863
-  - ~5ms | 未知_🏳️_youtube@资源分享师_ZZ_113
-  - ~5ms | 🇺🇸 US 1002 → tg@nicevpn123
-  - ~5ms | 🏁RELAY-172.67.122.83-7735
-  - ~5ms | 俄罗斯 016
-  - ~5ms | 🇫🇷FR_184|319KB/s|M003-260806
-  - ~5ms | 美国 747
-  - ~5ms | 🇺🇸 US 1997 → tg@nicevpn123
-  - ~5ms | 🇺🇸 US 1996 → tg@nicevpn123
-  - ~5ms | 🇵🇱PL²_5|6.3MB/s|GPT⁺|X|[广播|住宅拨号]
-  - ~5ms | 🇫🇷法国FR006 1.13MB/s中性 TG@jcnode
-  - ~5ms | 🏁RELAY-104.21.81.238-8111
-  - ~5ms | 🏁RELAY-154.92.9.253-7850
-  - ~5ms | 巴西 012
-  - ~5ms | 🏁RELAY-104.19.173.68-1578
-  - ~5ms | 🏁RELAY-154.92.9.156-7866
-  - ~5ms | 未知_🏳️_youtube@资源分享师_ZZ_209
-  - ~5ms | 🇺🇸 US 1374 → tg@nicevpn123
-  - ~5ms | 未知_🏳️_youtube@资源分享师_ZZ_120
-  - ~5ms | 美国 055
-  - ~5ms | 美国 115
-  - ~5ms | 🏁RELAY-104.31.16.35-8043
-  - ~5ms | 🏁RELAY-104.21.16.156-1365
-  - ~5ms | 🇺🇸 US 2001 → tg@nicevpn123
-  - ~5ms | 🇺🇸 US 1987 → tg@nicevpn123
-  - ~5ms | 美国 468
-  - ~5ms | 荷兰 024
-  - '~5ms | 美国 387 #2'
-  - ~6ms | 🇺🇸 US 784 → tg@nicevpn123
-  - ~6ms | 🏁RELAY-23.227.38.39-0107
-  - ~6ms | 美国 701
-  - ~6ms | 美国 697
-  - ~6ms | 🏁RELAY-23.227.38.22-1448
-  - '~6ms | 美国 038 #2'
-  - ~6ms | 🇺🇸US_338|72KB/s|M003-260806
-  - ~6ms | 美国 157
-  - ~6ms | 美国 745
-  - ~6ms | 美国 970
-  - ~6ms | 美国079
-  - ~6ms | 🇺🇸 US 1550 → tg@nicevpn123
-  - ~6ms | 美国 109
-  - ~6ms | trojan-11668
-  - ~6ms | 🏁RELAY-154.92.9.191-7859
-  - ~6ms | 🏁RELAY-172.67.103.86-7741
-  - ~6ms | 🇺🇸 US 1670 → tg@nicevpn123
-  - ~6ms | qilan.de | US VMESS 26063 | 22.3MB/S HOST
-  - ~6ms | 🏁RELAY-104.31.16.28-8067
-  - '~6ms | 美国 414 #2'
-  - '~6ms | 英国 013 #2'
-  - ~6ms | 🏴‍☠_3Relay_🇺🇸US-🇺🇸US_1180|6.7MB/s|X
-  - ~6ms | 美国 427
-  - ~6ms | 美国 142
-  - ~6ms | 🇺🇸 US 1221 → tg@nicevpn123
-  - ~6ms | 🏁RELAY-141.193.213.10-0102
-  - ~6ms | 🇺🇸 US 1301 → tg@nicevpn123
-  - '~6ms | 美国 399 #2'
-  - ~6ms | 🇺🇸 US 1944 → tg@nicevpn123
-  - ~6ms | 🇺🇸 US 1649 → tg@nicevpn123
-  - ~6ms | 美国 148
-  - ~6ms | trojan-232939919
-  - ~6ms | 未知_🏳️_youtube@资源分享师_ZZ_174
-  - ~6ms | 🏁RELAY-104.19.223.127-8145
-  - ~6ms | 🏁RELAY-104.21.91.112-1349
-  - ~6ms | 🏁RELAY-188.114.99.9-0082
-  - ~6ms | 🇺🇸 US 1209 → tg@nicevpn123
-  - ~6ms | 🇺🇸 US 1933 → tg@nicevpn123
-  - ~6ms | 🏁RELAY-104.31.16.32-8047
-  - ~6ms | 🇺🇸 US 1999 → tg@nicevpn123
-  - ~6ms | 🇺🇸 US 469 → tg@nicevpn123
-  - ~6ms | IT 9 → tg@nicevpn123
-  - ~6ms | 🏁RELAY-104.27.0.1-0265
-  - ~6ms | 美国 090
-  - ~6ms | 🇺🇸美国US044 1.81MB/s中性 TG@jcnode
-  - ~6ms | 🏁RELAY-172.67.175.148-2346
-  - ~6ms | 🏁RELAY-172.67.73.208-1554
-  - ~6ms | 🏁RELAY-104.31.16.41-8035
-  - '~6ms | 美国 170 #2'
-  - ~6ms | 🇫🇷法国FR005 1.22MB/s中性 TG@jcnode
-  - ~6ms | 🇺🇸 US 61 → tg@nicevpn123
-  - ~6ms | 荷兰 019
-  - ~6ms | 🏁RELAY-147.185.161.169-7912
-  - ~6ms | 美国 426
-  - ~6ms | 🏁RELAY-154.92.9.73-7840
-  - ~6ms | 🏁RELAY-203.30.188.189-1532
-  - '~6ms | 美国 407 #2'
-  - ~6ms | 🇺🇸 US 168 → tg@nicevpn123
-  - ~6ms | 🇺🇸 US 2008 → tg@nicevpn123
-  - ~6ms | 🇫🇷FR_181|954KB/s|M003-260806
-  - ~6ms | 美国 069
-  - ~6ms | 🇺🇸 US 1868 → tg@nicevpn123
-  - ~6ms | 🏁RELAY-190.93.246.41-7607
-  - ~6ms | 🏁RELAY-203.30.191.8-2007
-  - ~6ms | trojan-222616514
-  - ~6ms | 🏁RELAY-154.92.9.162-7865
-  - '~6ms | 巴西 009 #2'
-  - ~6ms | 🏁RELAY-172.67.131.245-7731
-  - ~6ms | 🏁RELAY-104.25.235.38-8089
-  - ~6ms | 未知_🏳️_youtube@资源分享师_ZZ_115
-  - ~6ms | 🇺🇸 US 1652 → tg@nicevpn123
-  - ~6ms | 🇺🇸 US 1534 → tg@nicevpn123
-  - ~6ms | 未知_🏳️_youtube@资源分享师_ZZ_169
-  - ~6ms | 🏁RELAY-104.26.4.57-2483
-  - ~6ms | 美国 164
-  - ~6ms | 🏁RELAY-154.92.9.3-7848
-  - ~6ms | 美国 204
-  - ~6ms | 🇺🇸 US 441 → tg@nicevpn123
-  - ~6ms | 🏁RELAY-154.92.9.58-7845
-  - ~6ms | 未知_🏳️_youtube@资源分享师_ZZ_141
-  - ~6ms | 🏁RELAY-154.92.9.132-7871
-  - ~6ms | 美国 612
-  - ~6ms | 🏁RELAY-154.92.9.56-7846
-  - '~6ms | 英国 024 #2'
-  - '~6ms | 美国 360 #2'
-  - ~6ms | 美国 212
-  - ~6ms | 荷兰 001
-  - ~6ms | 🇺🇸 US 1462 → tg@nicevpn123
-  - ~6ms | 🇺🇸 US 927 → tg@nicevpn123
-  - ~6ms | 🏁RELAY-104.24.255.191-8097
-  - ~6ms | 未知_🏳️_youtube@资源分享师_ZZ_76
-  - ~6ms | 🇺🇸 US 928 → tg@nicevpn123
-  - ~6ms | 🇩🇪德国DE130 测速未知中性 TG@jcnode
-  - ~6ms | 🏁RELAY-104.21.79.246-8115
-  - ~6ms | 美国 627
-  - ~6ms | 美国 403
-  - ~6ms | 🇺🇸 US 730 → tg@nicevpn123
-  - ~6ms | 美国 171
-  - ~6ms | qilan.de | US VMESS 68906 | 2.2MB/S HOST
-  - ~6ms | 🏁RELAY-172.67.199.34-2197
-  - ~6ms | 🇺🇸 US 1183 → tg@nicevpn123
-  - ~6ms | 🏁RELAY-104.27.69.12-8080
-  - '~6ms | 美国 415 #2'
-  - ~6ms | 🇺🇸 US 1208 → tg@nicevpn123
-  - ~6ms | 🇺🇸 US 1172 → tg@nicevpn123
-  - ~6ms | 🇺🇸 US 1512 → tg@nicevpn123
-  - ~6ms | 🏁RELAY-188.114.99.11-0012
-  - ~6ms | 🇺🇸 US 86 → tg@nicevpn123
-  - ~6ms | 🇺🇸 US 1995 → tg@nicevpn123
-  - ~6ms | 🏁RELAY-172.67.79.117-4710
-  - ~6ms | 美国 151
-  - '~6ms | 美国 379 #2'
-  - '~6ms | 巴西 001 #2'
-  - ~6ms | 美国 016
-  - ~6ms | 美国  YouTube@小青科学网_308
-  - ~6ms | 🇺🇸 US 2002 → tg@nicevpn123
-  - ~6ms | 🏁RELAY-104.16.219.230-8176
-  - ~6ms | 美国 244
-  - ~6ms | 美国 636
-  - ~6ms | 🏁RELAY-104.16.8.3-8174
-  - ~6ms | 🇫🇷FR_178|990KB/s|M003-260806
-  - ~6ms | 美国  YouTube@小青科学网_138
-  - ~6ms | IT 17 → tg@nicevpn123
-  - ~6ms | 美国 633
-  - '~6ms | 美国 211 #2'
-  - ~6ms | 🏁RELAY-162.159.36.103-7791
-  - ~6ms | 🇺🇸 US 1247 → tg@nicevpn123
-  - '~6ms | 美国 412 #2'
-  - ~6ms | 🇺🇸 US 648 → tg@nicevpn123
-  - ~6ms | 🏁RELAY-172.67.191.167-7714
-  - ~6ms | BG 7 → tg@nicevpn123
-  - ~6ms | 美国 095
-  - ~6ms | 🏁RELAY-104.19.36.160-1579
-  - ~6ms | 🏁RELAY-154.92.9.81-7835
-  - ~6ms | 🇺🇸 US 1007 → tg@nicevpn123
-  - ~6ms | 🏁RELAY-154.92.9.29-7849
-  - ~6ms | 🇺🇸 US 192 → tg@nicevpn123
-  - ~6ms | 🏁RELAY-172.64.150.57-4205
-  - ~6ms | 🇺🇸 US 1290 → tg@nicevpn123
-  - ~6ms | 🏁RELAY-203.23.104.45-7565
-  - ~6ms | 🇺🇸 US 544 → tg@nicevpn123
-  - ~6ms | 🏁RELAY-154.92.9.171-7864
-  - ~6ms | 美国 698
-  - ~6ms | 美国 737
-  - ~6ms | 🇺🇸 US 925 → tg@nicevpn123
-  - ~6ms | 美国 139
-  - ~6ms | 未知_🏳️_youtube@资源分享师_ZZ_204
-  - ~6ms | 🇺🇸 US 326 → tg@nicevpn123
-  - ~6ms | 🇺🇸 US 16 → tg@nicevpn123
-  - ~6ms | 🏁RELAY-154.92.9.197-7858
-  - ~6ms | 🏁RELAY-104.25.107.206-8095
-  - ~6ms | 🏁RELAY-104.31.16.3-8051
-  - ~6ms | KZ哈萨克斯坦(https://awkj.cf/ky注册体验流媒体机场)youtube阿伟科技
-  - ~6ms | 🏁RELAY-104.27.115.85-8086
-  - ~6ms | 🇺🇸 US 194 → tg@nicevpn123
-  - ~6ms | 🏁RELAY-154.92.9.176-7862
-  - ~6ms | vmess-2159289769
-  - ~6ms | 美国 435
-  - ~6ms | 🇳🇱NL²_2|2.5MB/s|44%|GPT⁺|YT-US|X
-  - '~6ms | 美国 052 #2'
-  - ~6ms | 02.24|freesub|美国|加利福尼亚|旧金山03
-  - '~6ms | 美国 411 #2'
+  - 21ms | 🇫🇷FR_252|617KB/s|M003-260806
+  - 21ms | 🇫🇷FR_251|929KB/s|M003-260806
+  - 22ms | 🇫🇷FR_254|901KB/s|M003-260806
+  - 22ms | 🇫🇷FR_250|896KB/s|M003-260806
+  - 23ms | 🇫🇷FR_115|732KB/s|B007-260618
+  - 23ms | 🇫🇷FR_122|527KB/s|M003-260806
+  - 23ms | 🇫🇷FR_253|463KB/s|M003-260806
+  - 24ms | 🇫🇷FR_123|675KB/s|M003-260806
+  - 77ms | 🇺🇸US_239|75KB/s|M003-260806
+  - 86ms | 🇺🇸US_216|189KB/s|M003-260806
+  - 90ms | qilan.de | US Louis Downtown | 40.1MB/S HOST
+  - 102ms | 🇺🇸US_301|180KB/s|M003-260806
+  - 189ms | 🇺🇸US_299|165KB/s|M003-260806
+  - '494ms | 美国 071 #2'
+  - ~17ms | 🇺🇸 US 1151 → tg@nicevpn123
+  - ~17ms | 🇺🇸 US 595 → tg@nicevpn123
+  - ~17ms | 🏁RELAY-104.25.188.126-8093
+  - ~17ms | 美国 417
+  - ~17ms | 美国_🇺🇸_youtube@资源分享师_US_147
+  - ~17ms | 🇺🇸 US 112 → tg@nicevpn123
+  - ~17ms | 🏁RELAY-162.159.242.211-7805
+  - '~17ms | 美国 414 #2'
+  - ~17ms | 🇯🇵日本JP065 0.77MB/s纯净 TG@jcnode
+  - ~17ms | 美国_🇺🇸_youtube@资源分享师_US_3
+  - ~17ms | 美国 633
+  - ~17ms | 美国 019
+  - ~17ms | 美国 712
+  - ~17ms | 🏁RELAY-172.64.229.223-7751
+  - ~17ms | trojan-2519801
+  - ~17ms | 🇺🇸 US 704 → tg@nicevpn123
+  - ~17ms | 🇺🇸 US 1761 → tg@nicevpn123
+  - ~17ms | 🇺🇸US_302|262KB/s|M003-260806
+  - ~17ms | 🏁RELAY-104.31.16.37-8039
+  - ~17ms | 美国 698
+  - ~17ms | 🇺🇸 US 1005 → tg@nicevpn123
+  - ~17ms | 丹麦 004
+  - '~17ms | 美国 148 #2'
+  - ~17ms | 🏁RELAY-104.31.16.32-8047
+  - ~17ms | 🇺🇸 US 2025 → tg@nicevpn123
+  - ~17ms | 🇺🇸 US 2002 → tg@nicevpn123
+  - ~17ms | 🇯🇵日本JP027 1.44MB/s纯净 TG@jcnode
+  - ~17ms | 02.24|freesub|伯利兹|Belize01
+  - '~17ms | 美国 362 #2'
+  - ~17ms | 未知_🏳️_youtube@资源分享师_ZZ_161
+  - ~17ms | 🏁RELAY-104.24.208.25-8099
+  - ~17ms | 🏁RELAY-104.31.16.26-8069
+  - ~17ms | 🇺🇸 US 1969 → tg@nicevpn123
+  - ~17ms | 🇺🇸 US 154 → tg@nicevpn123
+  - ~17ms | 🏁RELAY-172.67.216.80-7696
+  - ~17ms | 🏁RELAY-162.159.241.242-7808
+  - ~17ms | 🇺🇸 US 1503 → tg@nicevpn123
+  - ~17ms | 未知_🏳️_youtube@资源分享师_ZZ_120
+  - ~17ms | 美国 220
+  - ~17ms | 🇺🇸US_298|88KB/s|M003-260806
+  - ~17ms | trojan-250743440
+  - ~17ms | 🏁RELAY-104.31.16.210-8073
+  - ~17ms | 🏁RELAY-104.24.225.78-8098
+  - ~17ms | 🏁RELAY-104.31.16.213-8072
+  - ~17ms | 🇺🇸 US 1780 → tg@nicevpn123
+  - ~17ms | 🏁RELAY-104.31.16.35-8042
+  - ~17ms | 🏁RELAY-23.227.38.33-0596
+  - ~17ms | 🇺🇸US-75.2.65.169-7117
+  - ~17ms | 荷兰 023
+  - ~17ms | 🇺🇸 US 1949 → tg@nicevpn123
+  - ~17ms | 🏁RELAY-23.227.38.38-1545
+  - ~17ms | 巴西 008
+  - ~17ms | 🇺🇸 US 432 → tg@nicevpn123
+  - ~17ms | 🇺🇸 US 337 → tg@nicevpn123
+  - ~17ms | 美国 662
+  - ~17ms | 🇺🇸 US 1706 → tg@nicevpn123
+  - ~17ms | 🏁RELAY-23.227.38.22-1448
+  - ~17ms | 🇫🇷法国FR006 1.13MB/s中性 TG@jcnode
+  - ~17ms | 🏁RELAY-172.67.215.250-4665
+  - ~17ms | 美国 668
+  - ~17ms | 🇺🇸 US 745 → tg@nicevpn123
+  - ~17ms | 🇺🇸 US 192 → tg@nicevpn123
+  - ~17ms | 🇺🇸US²_6|3.8MB/s|GPT⁺|X
+  - ~17ms | 🏁RELAY-162.159.242.143-7807
+  - ~17ms | 🏁RELAY-141.193.213.21-1688
+  - ~17ms | 🏁RELAY-203.30.189.191-0087
+  - ~17ms | 🇺🇸 US 1729 → tg@nicevpn123
+  - ~17ms | 🇺🇸 US 1817 → tg@nicevpn123
+  - ~17ms | 未知_🏳️_youtube@资源分享师_ZZ_126
+  - ~17ms | 🇺🇸US²_5|4.8MB/s|GPT|YT|X|[原生|机房]
+  - ~17ms | 🇺🇸 US 677 → tg@nicevpn123
+  - ~17ms | 🏁RELAY-104.24.206.115-8101
+  - ~17ms | 🏁RELAY-154.92.9.177-7861
+  - ~17ms | 🏁RELAY-104.19.208.207-8146
+  - ~17ms | 🇺🇸 US 2032 → tg@nicevpn123
+  - ~17ms | 美国 400
+  - ~17ms | 🇺🇸 US 580 → tg@nicevpn123
+  - ~17ms | trojan-250743441
+  - ~17ms | 🏁RELAY-154.92.9.51-7847
+  - ~17ms | 🏁RELAY-23.227.38.21-1504
+  - ~17ms | 🇺🇸 US 756 → tg@nicevpn123
+  - ~17ms | 🇺🇸US²_3|1.5MB/s|X
+  - ~17ms | 🇺🇸 US 1359 → tg@nicevpn123
+  - ~17ms | 🇺🇸 US 788 → tg@nicevpn123
+  - ~17ms | 🇺🇸 US 925 → tg@nicevpn123
+  - ~17ms | 🇺🇸 US 1743 → tg@nicevpn123
+  - ~17ms | 🏁RELAY-104.19.110.34-1619
+  - ~17ms | 🇺🇸 US 1938 → tg@nicevpn123
+  - ~17ms | 🏁RELAY-104.31.16.196-8077
+  - ~17ms | trojan-16166
+  - ~17ms | 🏁RELAY-104.18.7.138-1596
+  - ~17ms | 🇺🇸 US 845 → tg@nicevpn123
+  - ~17ms | 🏁RELAY-172.64.88.109-7747
+  - ~17ms | 🏁RELAY-104.21.79.246-8115
+  - ~17ms | 🏁RELAY-172.64.153.155-1356
+  - ~17ms | 🇺🇸 US 1628 → tg@nicevpn123
+  - ~17ms | 俄罗斯 016
+  - ~17ms | 美国 611
+  - ~17ms | 🏁RELAY-172.64.90.210-7746
+  - ~17ms | 🇺🇸 US 1605 → tg@nicevpn123
+  - ~17ms | 美国 235
+  - ~17ms | 美国 695
+  - ~17ms | 🏁RELAY-185.162.228.229-1430
+  - ~17ms | 🇺🇸美国US063 1.75MB/s中性 TG@jcnode
+  - ~17ms | 🏁RELAY-188.114.99.10-1508
+  - ~17ms | 🇺🇸 US 1003 → tg@nicevpn123
+  - ~17ms | 美国 967
+  - ~17ms | 🇺🇸 US 1916 → tg@nicevpn123
+  - ~17ms | trojan-250743436
+  - ~17ms | 美国 743
+  - ~17ms | 🇺🇸 US 358 → tg@nicevpn123
+  - ~17ms | 美国 016
+  - ~17ms | 🏁RELAY-172.66.154.167-1739
+  - ~17ms | trojan-222616506
+  - ~17ms | 🇺🇸 US 1153 → tg@nicevpn123
+  - '~17ms | 美国 389 #2'
+  - ~17ms | trojan-232939919
+  - ~17ms | 🏁RELAY-141.101.114.133-1402
+  - ~17ms | 🏁RELAY-104.17.21.243-1637
+  - ~17ms | 🇺🇸 US 988 → tg@nicevpn123
+  - ~17ms | 🇺🇸 US 1282 → tg@nicevpn123
+  - ~17ms | 02.24|freesub|澳大利亚01
+  - ~17ms | 未知_🏳️_youtube@资源分享师_ZZ_110
+  - ~17ms | 🏁RELAY-104.18.28.109-8151
+  - ~17ms | 🇺🇸US-167.88.62.68-6225
+  - ~17ms | 🇯🇵 JP 12 → tg@nicevpn123
+  - ~17ms | 🇺🇸 US 1670 → tg@nicevpn123
+  - ~17ms | 🏁RELAY-66.81.247.222-7286
+  - ~17ms | 🇺🇸 US 1566 → tg@nicevpn123
+  - ~17ms | 美国 804
+  - ~17ms | 02.24|freesub|澳大利亚02
+  - ~17ms | 未知_🏳️_youtube@资源分享师_ZZ_76
+  - ~17ms | 🏁RELAY-104.27.1.129-8087
+  - ~17ms | 🏁RELAY-104.31.16.65-8013
+  - ~17ms | 未知_🏳️_youtube@资源分享师_ZZ_115
+  - ~17ms | 分享日记_10
+  - ~17ms | 🏁RELAY-104.18.190.89-8154
+  - '~17ms | 美国 070 #2'
+  - ~17ms | 美国 706
+  - ~17ms | 🏁RELAY-162.159.244.36-7801
+  - ~17ms | 🏁RELAY-154.92.9.8-7838
+  - ~17ms | 🇺🇸 US 1834 → tg@nicevpn123
+  - ~17ms | 🇺🇸 US 1194 → tg@nicevpn123
+  - ~17ms | 🏁RELAY-162.159.245.122-7800
+  - '~17ms | 美国 189 #2'
+  - ~17ms | 🇺🇸 US 2028 → tg@nicevpn123
+  - ~17ms | 🏁RELAY-104.17.232.114-8166
+  - ~17ms | 美国 1025
+  - ~17ms | 美国 136
+  - ~17ms | 🏁RELAY-172.67.193.109-7708
+  - ~17ms | 🇺🇸 US 1707 → tg@nicevpn123
+  - ~17ms | 🇺🇸 US 926 → tg@nicevpn123
+  - ~17ms | 未知_🏳️_youtube@资源分享师_ZZ_160
+  - ~17ms | 巴西 012
+  - '~17ms | 巴西 010 #2'
+  - ~17ms | 美国 155
+  - ~17ms | 🏁RELAY-104.24.154.5-8106
+  - ~17ms | 美国 018
+  - ~17ms | 🇺🇸 US 80 → tg@nicevpn123
+  - ~17ms | 🇫🇷法国FR007 0.94MB/s中性 TG@jcnode
+  - ~17ms | trojan-258596218
+  - ~17ms | 🇺🇸 US 2035 → tg@nicevpn123
+  - '~17ms | 美国 392 #2'
+  - ~17ms | 🇺🇸 US 927 → tg@nicevpn123
+  - ~17ms | 🏁RELAY-104.31.16.44-8033
+  - ~17ms | 美国 245
+  - ~17ms | 🇺🇸 US 1572 → tg@nicevpn123
+  - ~17ms | 巴西 020
+  - ~17ms | 美国 655
+  - ~17ms | 🏁RELAY-159.246.55.180-7820
+  - ~17ms | 🇺🇸 US 1256 → tg@nicevpn123
+  - ~17ms | 🇺🇸 US 744 → tg@nicevpn123
+  - ~17ms | 美国 1023
+  - ~17ms | 未知_🏳️_youtube@资源分享师_ZZ_111
+  - ~17ms | 🏁RELAY-104.17.14.48-8169
+  - ~17ms | 🇺🇸 US 257 → tg@nicevpn123
+  - ~17ms | 🇺🇸 US 195 → tg@nicevpn123
+  - ~17ms | 🏁RELAY-104.31.16.29-8063
+  - '~17ms | 美国 394 #2'
+  - ~17ms | 🇺🇸 US 898 → tg@nicevpn123
+  - ~17ms | 🇺🇸美国US044 1.81MB/s中性 TG@jcnode
+  - ~17ms | 🇺🇸 US 1185 → tg@nicevpn123
+  - ~17ms | 巴西 025
+  - ~17ms | 美国 244
+  - ~17ms | 🏁RELAY-104.24.189.34-8103
+  - ~17ms | 美国 425
 rules:
 - MATCH,PROXY
